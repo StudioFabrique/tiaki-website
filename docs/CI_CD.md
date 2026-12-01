@@ -480,3 +480,15 @@ La synchronisation n'est ni une réplication transactionnelle ni une garantie de
 ---
 
 **Note de révision :** document consolidé à partir de la documentation CI/CD existante et des résultats de recette communiqués le 27 novembre 2026. Le dépôt et ses paramètres n'ont pas été inspectés directement lors de cette révision. Les fichiers de workflow et les paramètres GitHub/Vercel font foi ; les évolutions et validations restantes sont explicitement distinguées des fonctionnalités déjà opérationnelles.
+
+---
+
+### Clôture de CMS-02
+
+La recette d'intégration du mécanisme de synchronisation automatique des snapshots CMS est terminée au 1er décembre 2026.
+
+Les onze scénarios d'intégration ont été validés, notamment la génération des Pull Requests, leur actualisation, leur fermeture automatique, la gestion des échecs et l'authentification GitHub App avec le Client ID.
+
+Le déclenchement planifié a été confirmé par une exécution automatique le 30 novembre 2026 à 17 h 59 (UTC+1).
+
+L'exécution effective du workflow peut différer de l'heure théorique définie par le CRON. La supervision de la régularité des exécutions, des échecs et de la fraîcheur des snapshots sera traitée dans le cadre de CMS-04.

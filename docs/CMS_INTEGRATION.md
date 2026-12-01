@@ -863,3 +863,15 @@ La clôture de CMS-02 reste conditionnée à la livraison corrective (snapshot E
 - [Node.js — Test runner](https://nodejs.org/api/test.html)
 
 Ce document consolide le standard initial et les retours de développement et de recette communiqués au 27 novembre 2026. Le dépôt Git et les workflows n’ont pas été inspectés directement lors de cette révision. Les exemples relatifs aux futures pages restent des propositions.
+
+---
+
+### Clôture de CMS-02
+
+La recette d'intégration du mécanisme de synchronisation automatique des snapshots CMS est terminée au 1er décembre 2026.
+
+Les onze scénarios d'intégration ont été validés, notamment la génération des Pull Requests, leur actualisation, leur fermeture automatique, la gestion des échecs et l'authentification GitHub App avec le Client ID.
+
+Le déclenchement planifié a été confirmé par une exécution automatique le 30 novembre 2026 à 17 h 59 (UTC+1).
+
+L'exécution effective du workflow peut différer de l'heure théorique définie par le CRON. La supervision de la régularité des exécutions, des échecs et de la fraîcheur des snapshots sera traitée dans le cadre de CMS-04.
