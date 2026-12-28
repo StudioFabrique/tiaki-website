@@ -1,0 +1,337 @@
+{
+  "hero": {
+    "title": "Une histoire humaine, une ambition collective",
+    "description": "Découvrez comment une initiative née des besoins des aidant(e)s est devenue un projet de coopération transfrontalière entre la France et l’Espagne.",
+    "image": {
+      "src": "/images/photos/consortium.webp",
+      "alt": ""
+    }
+  },
+  "origins": {
+    "title": "Tout commence par un besoin",
+    "description": "T-IA-KI est né de la volonté de mieux accompagner celles et ceux qui prennent soin de leurs proches au quotidien.",
+    "paragraphs": [
+      "Les aidant(e)s jouent un rôle essentiel auprès des personnes en situation de handicap ou de perte d’autonomie. Pourtant, l’accès à des ressources adaptées, à des formations et à des informations utiles reste un enjeu majeur.",
+      "L’association Twinkle Star for 64, directement confrontée aux problématiques de l’aidance, est à l’origine du projet. Dès la fin de l’année 2024, elle engage avec Navarrabiomed une recherche de partenaires capables de construire une réponse commune.",
+      "L’ambition est de rapprocher les connaissances des professionnels, les expériences des aidant(e)s et les possibilités offertes par le numérique, en complément de l’accompagnement existant."
+    ]
+  },
+  "consortium": {
+    "title": "D’une initiative à un projet européen",
+    "description": "Des compétences complémentaires réunies autour d’une même ambition.",
+    "paragraphs": [
+      "Début 2025, l’ESTIA devient chef de file et participe à la structuration du projet. Entre janvier et avril 2025, les partenaires se réunissent pour préciser les besoins, les objectifs et le rôle de chacun.",
+      "Le projet rassemble neuf structures françaises et espagnoles issues de la recherche, du secteur médico-social, du développement numérique et de l’accompagnement des personnes.",
+      "Cette coopération s’inscrit dans le programme Interreg POCTEFA 2021-2027, avec le soutien de l’Union européenne. Elle vise à partager les savoir-faire des deux côtés de la frontière et à construire des ressources utiles aux aidant(e)s."
+    ]
+  },
+  "timeline": {
+    "eyebrow": "Notre histoire",
+    "title": "Chaque étape nous rapproche de notre ambition.",
+    "description": "Faites tourner le cadran, utilisez les flèches ou lancez la lecture automatique pour découvrir les moments qui façonnent T-IA-KI.",
+    "labels": {
+      "chapter": "Chapitre",
+      "of": "sur",
+      "previous": "Année précédente",
+      "next": "Année suivante",
+      "play": "Lancer la lecture automatique",
+      "pause": "Mettre en pause la lecture automatique"
+    },
+    "statusLabels": {
+      "completed": "Réalisé",
+      "in-progress": "En cours",
+      "planned": "Prévisionnel"
+    },
+    "chapters": [
+      {
+        "year": 2024,
+        "title": "La naissance d’une initiative",
+        "description": "Twinkle Star for 64 et Navarrabiomed engagent les premières démarches pour construire une réponse commune aux besoins des aidant(e)s.",
+        "highlight": {
+          "label": "Origines du projet"
+        },
+        "events": [
+          {
+            "id": "project-origins",
+            "title": "Les premières recherches de partenaires",
+            "description": "L’association Twinkle Star for 64, à l’origine de T-IA-KI, commence à rechercher des partenaires avec Navarrabiomed.",
+            "startDate": "2024-12-01",
+            "dateLabel": "Fin 2024",
+            "datePrecision": "approximate",
+            "status": "completed",
+            "category": "origin",
+            "partnerIds": [
+              "tsf64",
+              "navarrabiomed"
+            ],
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section C5.1, pages 47-48"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Une ambition qui devient collective",
+        "description": "L’ESTIA prend le rôle de chef de file et neuf partenaires se réunissent autour d’un projet transfrontalier.",
+        "highlight": {
+          "label": "partenaires",
+          "value": "9"
+        },
+        "events": [
+          {
+            "id": "estia-lead",
+            "title": "L’engagement de l’ESTIA",
+            "description": "L’ESTIA devient chef de file et contribue à structurer le projet.",
+            "startDate": "2025-01-01",
+            "dateLabel": "Début 2025",
+            "datePrecision": "approximate",
+            "status": "completed",
+            "category": "partnership",
+            "partnerIds": [
+              "estia"
+            ],
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section C5.1, page 48"
+              }
+            ]
+          },
+          {
+            "id": "consortium-formation",
+            "title": "La constitution du consortium",
+            "description": "Les partenaires rejoignent progressivement le projet et affinent ensemble la problématique et leurs contributions.",
+            "startDate": "2025-01-01",
+            "dateLabel": "Janvier – avril 2025",
+            "datePrecision": "range",
+            "status": "completed",
+            "category": "partnership",
+            "endDate": "2025-04-30",
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section C5.1, page 48"
+              }
+            ]
+          },
+          {
+            "id": "project-application",
+            "title": "La formalisation du projet européen",
+            "description": "Le dossier de candidature définit les objectifs, le partenariat et le plan d’action de T-IA-KI dans le cadre du programme Interreg POCTEFA.",
+            "startDate": "2025-04-01",
+            "dateLabel": "Avril 2025",
+            "datePrecision": "month",
+            "status": "completed",
+            "category": "funding",
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Dossier de candidature, sections A, C4 et C5 (version datée d’avril 2025)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "De l’ambition à la réalisation",
+        "description": "Le consortium engage l’étude des besoins des aidant(e)s et pose les bases fonctionnelles et techniques de la plateforme.",
+        "highlight": {
+          "label": "Étude des besoins engagée"
+        },
+        "events": [
+          {
+            "id": "project-period-start",
+            "title": "Début de la période prévue du projet",
+            "description": "Le dossier de candidature fixe le début de la période de réalisation au 1er janvier 2026.",
+            "startDate": "2026-01-01",
+            "dateLabel": "1er janvier 2026",
+            "datePrecision": "day",
+            "status": "planned",
+            "category": "funding",
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section A1, page 1"
+              }
+            ]
+          },
+          {
+            "id": "needs-study-preparation",
+            "title": "Préparer l’étude des besoins",
+            "description": "Le consortium travaille sur les publics cibles et la préparation des entretiens dans le cadre d’une démarche centrée sur les utilisateurs.",
+            "startDate": "2026-03-26",
+            "dateLabel": "26 mars 2026",
+            "datePrecision": "day",
+            "status": "completed",
+            "category": "research",
+            "partnerIds": [
+              "estia"
+            ],
+            "sources": [
+              {
+                "title": "Compte rendu de la réunion du 26 mars 2026",
+                "reference": "Action 3.1"
+              }
+            ]
+          },
+          {
+            "id": "technical-framing",
+            "title": "Poser les fondations de la plateforme",
+            "description": "STEP et ESTIA cadrent l’organisation du développement, l’architecture technique et les travaux du cahier des charges.",
+            "startDate": "2026-04-30",
+            "dateLabel": "30 avril 2026",
+            "datePrecision": "day",
+            "status": "completed",
+            "category": "development",
+            "partnerIds": [
+              "step",
+              "estia"
+            ],
+            "sources": [
+              {
+                "title": "Compte rendu STEP–ESTIA du 30 avril 2026",
+                "reference": "Sections 1 à 4"
+              }
+            ]
+          },
+          {
+            "id": "first-interviews",
+            "title": "Les premiers entretiens",
+            "description": "Le consortium confirme le démarrage des entretiens auprès des aidant(e)s et prépare la poursuite de l’étude avec les partenaires espagnols.",
+            "startDate": "2026-05-21",
+            "dateLabel": "Mai 2026",
+            "datePrecision": "month",
+            "status": "completed",
+            "category": "research",
+            "sources": [
+              {
+                "title": "Compte rendu de la réunion du 21 mai 2026",
+                "reference": "Action 3.1"
+              }
+            ]
+          },
+          {
+            "id": "alpha-milestone",
+            "title": "Une première version de la plateforme",
+            "description": "Une version alpha est attendue en décembre selon le calendrier présenté en avril 2026. La réalisation de ce jalon reste à confirmer.",
+            "startDate": "2026-12-01",
+            "dateLabel": "Décembre 2026",
+            "datePrecision": "month",
+            "status": "planned",
+            "category": "development",
+            "sources": [
+              {
+                "title": "Compte rendu STEP–ESTIA du 30 avril 2026",
+                "reference": "Section 1 – Contexte et objectifs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "title": "Enrichir la solution",
+        "description": "Les travaux prévus portent sur le développement des outils numériques et leur intégration, ainsi que sur la valorisation des bonnes pratiques.",
+        "highlight": {
+          "label": "Prévisionnel"
+        },
+        "events": [
+          {
+            "id": "digital-tools-2027",
+            "title": "Développer les outils numériques",
+            "description": "Le plan d’action prévoit la poursuite des développements, notamment des outils d’assistance numérique, et leur intégration à la plateforme.",
+            "startDate": "2027-01-01",
+            "dateLabel": "2027",
+            "datePrecision": "year",
+            "status": "planned",
+            "category": "development",
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section C5.4, actions 3 et 4"
+              }
+            ]
+          },
+          {
+            "id": "institutionalisation-2027",
+            "title": "Préparer l’ancrage des bonnes pratiques",
+            "description": "Le projet prévoit des démarches visant à favoriser la reconnaissance et la diffusion des pratiques dans les écosystèmes de santé français et espagnols.",
+            "startDate": "2027-01-01",
+            "dateLabel": "2027",
+            "datePrecision": "year",
+            "status": "planned",
+            "category": "sustainability",
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section C5.4, activité 5.4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "year": 2028,
+        "title": "Partager les résultats et préparer la suite",
+        "description": "Le projet prévoit des actions de formation, de diffusion et de valorisation pour inscrire les résultats dans la durée.",
+        "highlight": {
+          "label": "Prévisionnel"
+        },
+        "events": [
+          {
+            "id": "training-seminars-2028",
+            "title": "Former et partager les connaissances",
+            "description": "Des séminaires de formation et d’échanges interprofessionnels sont prévus afin de diffuser les pratiques et de faciliter l’appropriation de T-IA-KI.",
+            "startDate": "2028-01-01",
+            "dateLabel": "2028",
+            "datePrecision": "year",
+            "status": "planned",
+            "category": "communication",
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section C5.4, activité 5.3, pages 59-60"
+              }
+            ]
+          },
+          {
+            "id": "project-period-end",
+            "title": "Vers la pérennisation du projet",
+            "description": "La fin de la période de réalisation est prévue au 31 décembre 2028. Le projet prévoit de favoriser la continuité de la solution au-delà de cette échéance.",
+            "startDate": "2028-12-31",
+            "dateLabel": "31 décembre 2028",
+            "datePrecision": "day",
+            "status": "planned",
+            "category": "sustainability",
+            "sources": [
+              {
+                "title": "Dossier de candidature T-IA-KI",
+                "reference": "Section A1, page 1 ; section B2.6"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "perspectives": {
+    "title": "Une histoire qui continue de s’écrire",
+    "description": "Construire des ressources utiles, les éprouver auprès des utilisateurs et favoriser leur appropriation dans la durée.",
+    "paragraphs": [
+      "T-IA-KI s’appuie sur une démarche de conception centrée sur les utilisateurs. Les retours des aidant(e)s et des professionnels doivent guider la création des contenus, le développement de la plateforme et son amélioration.",
+      "Les étapes à venir prévoient le développement et l’expérimentation de la solution, la formation et le partage des bonnes pratiques, ainsi que des actions favorisant leur reconnaissance.",
+      "L’objectif à long terme est de contribuer à un accompagnement mieux coordonné et de faciliter l’accès aux ressources, en complément du travail des professionnels de santé."
+    ]
+  },
+  "cta": {
+    "title": "Découvrez les acteurs de cette histoire",
+    "description": "Explorez les compétences du consortium et les fondements de la coopération transfrontalière qui rendent T-IA-KI possible.",
+    "partnersLinkLabel": "Découvrir les partenaires",
+    "cooperationLinkLabel": "Comprendre la coopération transfrontalière"
+  }
+}

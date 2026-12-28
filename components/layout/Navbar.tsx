@@ -1,10 +1,10 @@
-"use client";
+"use client"
 
-import { useEffect, useState } from "react";
+import { useEffect, useState } from "react"
 
 import Image from "next/image"
 import Link from "next/link"
-import { Menu } from "lucide-react"
+import { Menu, ChevronDown } from "lucide-react"
 
 import { Container } from "@/components/layout/Container"
 import { Button } from "@/components/ui/button"
@@ -15,6 +15,15 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet"
+import { understandingNavigation } from "@/lib/i18n/understanding-navigation"
+import { UnderstandingNavigationMenu } from "@/components/layout/UnderstandingNavigationMenu"
+
+import {
+  NavigationMenu,
+  NavigationMenuList,
+  NavigationMenuItem,
+  NavigationMenuLink,
+} from "@/components/ui/navigation-menu"
 import { getNavigationContent } from "@/lib/content/navigation"
 import {
   getLocalizedPath,
@@ -32,51 +41,53 @@ const navigationRoutes = [
   "home",
   "resources",
   "platform",
-  "about",
+  "understanding",
   "contact",
 ] as const satisfies readonly RouteKey[]
 
-const navigationLocales: SiteLocale[] = [
-  "fr",
-  "es",
-];
+const navigationLocales: SiteLocale[] = ["fr", "es"]
 
 export function Navbar({ locale, currentRoute }: NavbarProps) {
+  const [isScrolled, setIsScrolled] = useState(false)
 
-  const [isScrolled, setIsScrolled] = useState(false);
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 12)
+    }
 
-useEffect(() => {
-  const handleScroll = () => {
-    setIsScrolled(window.scrollY > 12);
-  };
+    handleScroll()
 
-  handleScroll();
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
+    })
 
-  window.addEventListener("scroll", handleScroll, {
-    passive: true,
-  });
-
-  return () => {
-    window.removeEventListener("scroll", handleScroll);
-  };
-}, []);
-
+    return () => {
+      window.removeEventListener("scroll", handleScroll)
+    }
+  }, [])
 
   const content = getNavigationContent(locale)
+  const understandingContent = understandingNavigation[locale]
+
+  const isAboutActive = understandingContent.items.some(
+    (item) => item.route === currentRoute
+  )
 
   const otherLocale: SiteLocale = locale === "fr" ? "es" : "fr"
 
   const languageHref = getLocalizedPath(currentRoute, otherLocale)
 
   return (
-    <header  className={cn(
-    "tiaki-navbar sticky top-0 z-40 w-full",
-    "border-b transition-[background-color,box-shadow,border-color] duration-300",
-    "motion-reduce:transition-none",
-    isScrolled
-      ? "border-border/50 bg-background/70 shadow-lg backdrop-blur-xl backdrop-saturate-250"
-      : "border-transparent bg-background"
-  )}>
+    <header
+      className={cn(
+        "tiaki-navbar sticky top-0 z-40 w-full",
+        "border-b transition-[background-color,box-shadow,border-color] duration-300",
+        "motion-reduce:transition-none",
+        isScrolled
+          ? "border-border/50 bg-background/70 shadow-lg backdrop-blur-xl backdrop-saturate-250"
+          : "border-transparent bg-background"
+      )}
+    >
       <Container>
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
@@ -97,28 +108,44 @@ useEffect(() => {
           </Link>
 
           {/* Desktop navigation */}
-          <nav className="hidden items-center gap-8 lg:flex">
-            {navigationRoutes.map((route) => {
-              const isActive = currentRoute === route
+          <NavigationMenu className="hidden lg:flex">
+            <NavigationMenuList className="gap-8">
+              {navigationRoutes.map((route) => {
+                if (route === "understanding") {
+                  return (
+                    <UnderstandingNavigationMenu
+                      key={route}
+                      locale={locale}
+                      currentRoute={currentRoute}
+                    />
+                  )
+                }
 
-              return (
-                <Link
-                  data-a11y-text-link
-                  key={route}
-                  href={getLocalizedPath(route, locale)}
-                  aria-current={isActive ? "page" : undefined}
-                  className={cn(
-                    "font-heading text-sm font-medium transition-colors",
-                    isActive
-                      ? "text-foreground"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  {content[route]}
-                </Link>
-              )
-            })}
-          </nav>
+                const isActive = currentRoute === route
+
+                return (
+                  <NavigationMenuItem key={route}>
+                    <NavigationMenuLink
+                      render={<Link href={getLocalizedPath(route, locale)} />}
+                      data-a11y-text-link
+                      active={isActive}
+                      aria-current={isActive ? "page" : undefined}
+                      className={cn(
+                        "bg-transparent p-0 font-heading text-sm font-medium",
+                        "transition-colors hover:bg-transparent",
+                        "data-active:bg-transparent",
+                        isActive
+                          ? "text-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      {content[route]}
+                    </NavigationMenuLink>
+                  </NavigationMenuItem>
+                )
+              })}
+            </NavigationMenuList>
+          </NavigationMenu>
 
           {/* Desktop actions */}
           <div className="hidden items-center gap-4 lg:flex">
@@ -174,10 +201,59 @@ useEffect(() => {
 
               {/* Navigation */}
               <div className="flex min-h-0 flex-1 flex-col">
-                <nav className="flex flex-col gap-2 px-4 py-6">
+                <nav className="flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto px-4 py-6">
                   {navigationRoutes.map((route, index) => {
                     const isActive = currentRoute === route
+                    if (route === "understanding") {
+                      return (
+                        <details
+                          key={route}
+                          open={isAboutActive}
+                          className="group rounded-2xl bg-muted/50"
+                        >
+                          <summary
+                            className={cn(
+                              "flex min-h-14 cursor-pointer list-none items-center justify-between",
+                              "rounded-2xl px-4 py-3 font-heading text-lg font-semibold",
+                              "[&::-webkit-details-marker]:hidden",
+                              isAboutActive
+                                ? "text-foreground"
+                                : "text-muted-foreground"
+                            )}
+                          >
+                            {understandingContent.label}
 
+                            <ChevronDown
+                              aria-hidden="true"
+                              className="size-4 transition-transform group-open:rotate-180 motion-reduce:transition-none"
+                            />
+                          </summary>
+
+                          <div className="space-y-1 px-3 pb-3">
+                            {understandingContent.items.map((item) => (
+                              <Link
+                                key={item.route}
+                                href={getLocalizedPath(item.route, locale)}
+                                data-a11y-text-link
+                                aria-current={
+                                  currentRoute === item.route
+                                    ? "page"
+                                    : undefined
+                                }
+                                className={cn(
+                                  "block rounded-xl px-4 py-3 text-sm font-medium transition-colors",
+                                  currentRoute === item.route
+                                    ? "bg-tiaki-blue/30 text-foreground"
+                                    : "text-muted-foreground hover:bg-background hover:text-foreground"
+                                )}
+                              >
+                                {item.title}
+                              </Link>
+                            ))}
+                          </div>
+                        </details>
+                      )
+                    }
                     return (
                       <Link
                         data-a11y-text-link

@@ -4,12 +4,15 @@ import { Container } from "@/components/layout/Container"
 import { getHomeContent } from "@/lib/content/home"
 import type { SiteLocale } from "@/lib/i18n/config"
 
+import { getPartnersFallback } from "@/lib/partners/fallback"
+
 type HomeFundingProps = {
   locale: SiteLocale
 }
 
 export function HomeFunding({ locale }: HomeFundingProps) {
   const { funding } = getHomeContent(locale)
+    const partners = getPartnersFallback(locale)
 
   return (
     <section className="py-2 sm:py-6 lg:py-12">
@@ -52,9 +55,9 @@ export function HomeFunding({ locale }: HomeFundingProps) {
               </h3>
 
               <div className="mt-10 grid grid-cols-2 overflow-hidden rounded-[1.5rem] border sm:grid-cols-3 lg:grid-cols-5">
-                {funding.partners.map((partner) => (
+                {partners.map((partner) => (
                   <div
-                    key={partner.name}
+                    key={partner.id}
                     className="group flex min-h-[130px] items-center justify-center border-r border-b p-6 last:border-r-0 sm:min-h-[150px]"
                   >
                     <div className="relative h-[72px] w-full">

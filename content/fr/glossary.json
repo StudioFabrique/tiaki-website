@@ -1,4 +1,3 @@
-
 {
   "title": "Glossaire",
   "description": "Retrouvez les définitions des termes utilisés sur T-IA-KI pour mieux comprendre l'accompagnement et les différents acteurs impliqués.",
@@ -35,6 +34,18 @@
       "term": "Professionnel de santé",
       "definition": "Personne exerçant une profession de santé réglementée, comme médecin, infirmier ou kinésithérapeute, et intervenant dans la prévention, les soins ou le suivi de la santé.",
       "keywords": ["médecin", "infirmier", "kinésithérapeute", "soins"]
+    },
+    {
+      "id": "aidant-familial",
+      "term": "Aidant familial",
+      "definition": "Membre de la famille qui apporte régulièrement une aide non professionnelle à un proche en raison d'une maladie, d'un handicap ou d'une perte d'autonomie. Contrairement à la notion plus large de proche aidant, ce terme implique un lien familial.",
+      "keywords": [
+        "famille",
+        "aidant",
+        "proche aidant",
+        "accompagnement familial",
+        "aide non professionnelle"
+      ]
     }
   ]
 }

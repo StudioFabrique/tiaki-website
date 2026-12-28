@@ -37,6 +37,22 @@ export const routes = {
     fr: "mentions-legales",
     es: "aviso-legal",
   },
+  understanding: {
+    fr: "comprendre-tiaki",
+    es: "comprender-tiaki",
+  },
+  cooperation: {
+    fr: "cooperation",
+    es: "cooperacion",
+  },
+  partners: {
+    fr: "partenaires",
+    es: "socios",
+  },
+  history: {
+    fr: "histoire",
+    es: "historia",
+  },
 } as const
 
 export type RouteKey = keyof typeof routes

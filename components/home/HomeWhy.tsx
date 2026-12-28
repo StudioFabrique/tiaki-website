@@ -51,7 +51,7 @@ export function HomeWhy({ locale }: HomeWhyProps) {
             <Link
               data-a11y-focus-inset
               data-a11y-layout="overlay"
-              href={getLocalizedPath("about", locale)}
+              href={getLocalizedPath("understanding", locale)}
               className="group relative min-h-[250px] overflow-hidden rounded-[1.5rem] focus-visible:ring-2 focus-visible:ring-tiaki-green-foreground focus-visible:ring-offset-2 focus-visible:ring-offset-tiaki-green focus-visible:outline-none sm:min-h-[350px] md:col-span-2"
             >
               <Image

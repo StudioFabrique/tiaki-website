@@ -1,0 +1,130 @@
+{
+  "hero": {
+    "title": "Au-delà des frontières, des solutions communes",
+    "description": "T-IA-KI rassemble des acteurs français et espagnols autour d’une ambition commune : améliorer le quotidien des aidant(e)s grâce au partage des connaissances, des expériences et des savoir-faire.",
+    "image": {
+      "src": "/images/photos/pyrernees-hero.webp",
+      "alt": "pyrenees"
+    }
+  },
+  "context": {
+    "title": "Des enjeux communs, des approches complémentaires",
+    "description": "De part et d’autre des Pyrénées, les aidant(e)s rencontrent des difficultés similaires : manque de ressources adaptées, isolement, fatigue physique et émotionnelle, accès limité aux expertises spécialisées. Les expériences et les pratiques développées dans les deux pays constituent une opportunité pour construire ensemble de nouvelles réponses.",
+    "countries": {
+      "france": {
+        "title": "France",
+        "description": "Les réseaux associatifs et les structures d’accompagnement mobilisés en France apportent leurs expériences dans le soutien global aux aidant(e)s et l’identification de leurs besoins.",
+        "strengths": [
+          "Accompagnement global des aidant(e)s",
+          "Mobilisation des réseaux associatifs",
+          "Identification des besoins des familles",
+          "Conception participative et développement numérique"
+        ]
+      },
+      "spain": {
+        "title": "Espagne",
+        "description": "Les partenaires espagnols apportent notamment leurs connaissances scientifiques, leurs savoir-faire spécialisés et leurs expériences dans l’accompagnement des personnes en situation de dépendance.",
+        "strengths": [
+          "Recherche et connaissances médicales",
+          "Activité physique adaptée et personnalisée",
+          "Accompagnement des personnes en situation de handicap",
+          "Innovation numérique au service de l’autonomie"
+        ]
+      }
+    },
+    "complementarity": {
+      "title": "La complémentarité au service des aidant(e)s",
+      "description": "En réunissant ces différentes compétences, T-IA-KI souhaite favoriser la transmission des savoir-faire, faciliter l’accès aux ressources et développer des solutions communes adaptées aux réalités du quotidien."
+    },
+    "note": "Les expertises présentées correspondent aux compétences mobilisées dans le cadre du projet T-IA-KI. Elles ne constituent pas une comparaison exhaustive des systèmes de santé et d’accompagnement français et espagnols."
+  },
+  "territories": {
+    "title": "Un projet ancré dans les territoires",
+    "description": "T-IA-KI s’appuie sur un réseau de partenaires implantés dans plusieurs régions françaises et espagnoles. Cette diversité territoriale permet de prendre en compte différentes réalités sociales, médicales et organisationnelles.",
+    "countries": {
+      "france": {
+        "title": "France",
+        "territories": [
+          {
+            "id": "nouvelle-aquitaine",
+            "name": "Nouvelle-Aquitaine",
+            "description": "Les Pyrénées-Atlantiques constituent un territoire structurant du projet, réunissant plusieurs partenaires associatifs, technologiques et de recherche."
+          },
+          {
+            "id": "occitanie",
+            "name": "Occitanie",
+            "description": "La Haute-Garonne contribue à la mobilisation des réseaux d’accompagnement et au partage des expériences liées aux maladies neurodégénératives."
+          }
+        ]
+      },
+      "spain": {
+        "title": "Espagne",
+        "territories": [
+          {
+            "id": "navarre",
+            "name": "Navarre",
+            "description": "Un territoire mobilisé pour ses compétences en recherche biomédicale, en activité physique adaptée et en développement de programmes personnalisés."
+          },
+          {
+            "id": "basque-country",
+            "name": "Pays basque",
+            "description": "Le Gipuzkoa contribue au projet à travers des expertises numériques destinées à l’accompagnement et au bien-être des personnes."
+          },
+          {
+            "id": "aragon",
+            "name": "Aragon",
+            "description": "La province de Saragosse participe à la mobilisation des professionnels, des aidant(e)s et des structures d’accompagnement."
+          },
+          {
+            "id": "catalonia",
+            "name": "Catalogne",
+            "description": "La présence d’un partenaire à Barcelone élargit les compétences du consortium dans les domaines du handicap et de l’inclusion."
+          }
+        ]
+      }
+    },
+    "mapLabel": "Carte des régions françaises et espagnoles dans lesquelles sont implantés les partenaires du projet T-IA-KI.",
+    "note": "Les régions présentées correspondent aux territoires d’implantation des partenaires. Les actions et les expérimentations du projet peuvent concerner des périmètres plus spécifiques au sein de ces territoires."
+  },
+  "pillars": {
+    "title": "Les piliers de notre coopération",
+    "description": "La coopération transfrontalière de T-IA-KI repose sur quatre axes complémentaires, permettant de transformer les connaissances et les expériences de terrain en solutions communes.",
+    "items": {
+      "knowledgeSharing": {
+        "title": "Partager les connaissances",
+        "description": "Mutualiser les connaissances scientifiques, médicales, sociales et technologiques pour les rendre plus accessibles aux aidant(e)s et aux professionnels."
+      },
+      "bestPractices": {
+        "title": "Échanger les bonnes pratiques",
+        "description": "Identifier, valoriser et transmettre les pratiques développées dans les deux pays, notamment dans les domaines de la rééducation, de l’activité physique adaptée, de la nutrition et de l’optométrie."
+      },
+      "coCreation": {
+        "title": "Co-construire les solutions",
+        "description": "Associer les aidant(e)s, les professionnels et les associations aux différentes étapes de conception, de développement et d’évaluation des outils afin de répondre aux besoins réels des utilisateurs."
+      },
+      "digitalInnovation": {
+        "title": "Innover grâce au numérique",
+        "description": "Développer une plateforme numérique commune et explorer les possibilités offertes par l’intelligence artificielle pour faciliter l’organisation du quotidien, l’accès aux ressources et la communication avec les professionnels."
+      }
+    }
+  },
+  "funding": {
+    "title": "Une coopération soutenue par l’Europe",
+    "description": "T-IA-KI s’inscrit dans une dynamique européenne de coopération territoriale visant à construire des réponses communes aux enjeux sociaux et territoriaux.",
+    "programme": {
+      "name": "Interreg POCTEFA 2021-2027",
+      "description": "Le programme Interreg VI-A Espagne-France-Andorre (POCTEFA 2021-2027) soutient les projets de coopération transfrontalière et contribue au renforcement de l’intégration économique et sociale des territoires situés de part et d’autre des Pyrénées.",
+      "websiteUrl": "https://www.poctefa.eu/fr/",
+      "websiteLinkLabel": "Découvrir le programme POCTEFA"
+    },
+    "funding": {
+      "title": "Un projet cofinancé par l’Union européenne",
+      "description": "Le projet T-IA-KI (EFA238/06) est cofinancé par l’Union européenne à hauteur de 65 % dans le cadre du programme Interreg VI-A Espagne-France-Andorre (POCTEFA 2021-2027), grâce au Fonds européen de développement régional (FEDER)."
+    }
+  },
+  "partnersCTA": {
+    "title": "Des compétences diverses, une ambition commune",
+    "description": "Associations, acteurs de la recherche, structures d’accompagnement et experts du numérique unissent leurs compétences pour construire des solutions adaptées aux besoins des aidant(e)s. Découvrez les organismes engagés dans cette coopération, leurs missions et leurs contributions au projet.",
+    "ctaLabel": "Découvrir les partenaires"
+  }
+}

@@ -116,45 +116,7 @@
   "funding": {
     "title": "Un proyecto europeo y transfronterizo.",
     "description": "El proyecto T-IA-KI está cofinanciado en un 65 % por la Unión Europea en el marco del programa Interreg VI-A España-Francia-Andorra (POCTEFA 2021-2027). El objetivo de POCTEFA es reforzar la integración económica y social de la zona fronteriza franco-española-andorrana.",
-    "partnersTitle": "Los socios del proyecto",
-    "partners": [
-      {
-        "name": "ESTIA",
-        "logo": "/images/logos/partners/estia.svg"
-      },
-      {
-        "name": "Navarrabiomed",
-        "logo": "/images/logos/partners/navarrabiomed.svg"
-      },
-      {
-        "name": "Rey Ardid",
-        "logo": "/images/logos/partners/rey-ardid.svg"
-      },
-      {
-        "name": "OROI",
-        "logo": "/images/logos/partners/oroi.svg"
-      },
-      {
-        "name": "STEP",
-        "logo": "/images/logos/partners/step.svg"
-      },
-      {
-        "name": "MND",
-        "logo": "/images/logos/partners/mnd.svg"
-      },
-      {
-        "name": "PEP64",
-        "logo": "/images/logos/partners/pep64.svg"
-      },
-      {
-        "name": "SIFU",
-        "logo": "/images/logos/partners/sifu.svg"
-      },
-      {
-        "name": "TSF64",
-        "logo": "/images/logos/partners/tsf64.svg"
-      }
-    ]
+    "partnersTitle": "Los socios del proyecto"
   },
   "finalCta": {
     "title": "Acompañar mejor empieza por conectar mejor",

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-IA-KI — Évolution de l’aidance en Espagne</title>
+<style>
+:root {color-scheme:light;--bg:#fbfaf7;--ink:#242822;--muted:#626960;--line:#d7d9d1;--green:#1d7746;--projection:#94b2df;--panel:#fffefa}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:32px 24px;background:var(--bg);color:var(--ink);font:15px/1.5 Arial,sans-serif}main{width:min(100%,1086px)}h1{font-size:clamp(23px,3vw,34px);line-height:1.18;letter-spacing:-.035em;margin:0 0 8px}p{margin:0}.subtitle,.hint,.note{color:var(--muted)}.subtitle{max-width:760px;font-size:14px}.summary{display:flex;flex-wrap:wrap;gap:12px 32px;margin:24px 0 12px}.summary strong{font-size:clamp(23px,3.2vw,34px);line-height:1.1;letter-spacing:-.045em;color:var(--green);font-variant-numeric:tabular-nums}.summary div{display:grid;gap:4px}.summary small{font-size:12px;color:var(--muted)}.chart-scroll{overflow-x:auto;position:relative}.chart{position:relative;min-width:640px}.chart svg{display:block;width:100%;height:auto;overflow:visible}.chart svg text{font-family:Arial,sans-serif;fill:var(--muted);font-size:12px}.chart svg .zone-label{font-size:12px;letter-spacing:.5px;font-weight:bold}.chart svg .grid{stroke:var(--line);stroke-dasharray:3 5}.chart svg .axis{stroke:var(--line)}.chart svg .year-selected{stroke:var(--muted);stroke-dasharray:2 4;opacity:.5}.legend{display:flex;flex-wrap:wrap;gap:6px 12px;padding:8px 0 16px}.legend button{display:inline-flex;align-items:center;gap:7px;border:1px solid transparent;padding:5px 8px;color:var(--ink);border-radius:5px;background:transparent;cursor:pointer;font:inherit;font-size:13px}.legend button[aria-pressed=true]{border-color:var(--line);background:var(--panel)}.swatch{width:18px;height:2px;background:var(--series-color);display:inline-block}.legend button[data-total=true] .swatch{height:3px}.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;margin-top:8px}.controls>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}button,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;padding:8px 12px}button:hover,select:hover{background:var(--panel)}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}.readout{border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:84px;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;padding:12px 0;font-variant-numeric:tabular-nums}.readout strong{font-size:22px;color:var(--green)}.readout .label{font-weight:bold}.readout small{color:var(--muted)}.readout .period{margin-left:auto;font-size:12px;color:var(--muted)}.note{font-size:12px;margin:16px 0 8px;max-width:950px}details{font-size:13px;margin-top:12px}summary{cursor:pointer;color:var(--green);font-weight:bold}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:12px 0}th,td{text-align:right;border-bottom:1px solid var(--line);padding:8px;white-space:nowrap}th:first-child,td:first-child{text-align:left}.table-scroll{overflow-x:auto}a{color:var(--green)}.sources{font-size:12px;line-height:1.7;color:var(--muted);margin:8px 0}.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:600px){body{padding:20px 14px;place-items:start center}.summary{gap:16px}.readout .period{margin-left:0}.chart-scroll{margin-right:-14px;padding-right:14px}.controls{justify-content:flex-start}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}} 
+</style>
+</head>
+<body><main>
+<h1>Évolution du nombre d’aidant(e)s en Espagne</h1>
+<p class="subtitle">Répartition par âge de 2014 à 2050. Enquêtes nationales et scénario démographique à taux d’aidance constants.</p>
+<div class="summary"><div><strong>4,40 M</strong><small>2023 · Enquête</small></div><div><strong>4,84 M</strong><small>2050 · Scénario</small></div><div><strong>+9,8 %</strong><small>Variation estimée 2023–2050</small></div></div>
+<div class="chart-scroll" tabindex="0" aria-label="Graphique défilable horizontalement sur petit écran">
+<div class="chart"><svg viewBox="0 0 1086 360" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Effectifs des aidant(e)s en Espagne par âge, 2014–2050</title><desc id="chart-desc">Six courbes dont le total. Les points 2014, 2020 et 2023 correspondent aux estimations d’enquête reprises du tableau de travail ; 2026 et 2050 sont des projections préliminaires. Les segments sont des interpolations linéaires. Les courbes voisines se déplacent temporairement au survol, sans modifier les données.</desc>
+<defs><clipPath id="reveal"><rect id="reveal-rect" x="0" y="0" width="1086" height="360"/></clipPath></defs>
+<g id="axes"></g><g clip-path="url(#reveal)" id="curves"></g><g id="selection" pointer-events="none"></g></svg></div></div>
+<div id="legend" class="legend" aria-label="Sélection d’une tranche d’âge"></div>
+<div class="readout" id="readout"><div><span class="label">Toutes les tranches</span><br><small>Survolez une courbe ou choisissez une tranche d’âge.</small></div><strong>4 837 705</strong><span class="period">2050 · Scénario préliminaire</span></div>
+<div class="controls"><div><label for="year">Année de référence</label><select id="year"><option>2014</option><option>2020</option><option>2023</option><option>2026</option><option selected>2050</option></select><button id="reset" type="button">Toutes les courbes</button></div><button id="replay" type="button">Rejouer l’animation</button></div>
+<p class="note"><strong>Prototype statistique à valider avant publication.</strong> Traits pleins : liaisons entre estimations d’enquête (2014, 2020, 2023). Pointillés : scénario à taux d’aidance constants (2026, 2050). Les années intermédiaires ne sont pas observées : les segments sont linéaires. Les valeurs 2026 et 2050 ne sont pas des projections officielles du nombre d’aidant(e)s. Les données sources n’ont pas été revérifiées dans cette adaptation. Les totaux repris du tableau de travail peuvent légèrement différer de la somme des classes d’âge.</p>
+<details><summary>Voir les données et les sources</summary><div class="table-scroll"><table id="table"><caption class="sr-only">Effectifs par tranche d’âge et année</caption></table></div><p class="sources">Sources indiquées dans le tableau de travail : <a href="https://www.sanidad.gob.es/estadEstudios/estadisticas/EncuestaEuropea/pdf/MODULO3ABSOLUTOSweb.pdf#page=344">EESE 2014, tableau 3.102</a> · <a href="https://www.sanidad.gob.es/estadEstudios/estadisticas/EncuestaEuropea/EncuestaEuropea2020/MODULO3ABSOLUTO.pdf#page=416">EESE 2020, tableau 3.124</a> · <a href="https://www.msps.es/estadEstudios/estadisticas/encuestaSaludEspana/ESdE2023/ESdE2023_MOD3_ABS.pdf#page=1269">ESdE 2023, tableau 3.140</a> · <a href="https://www.ine.es/jaxiT3/Tabla.htm?L=0&t=36643">INE, projections démographiques 2026–2076</a>.</p></details>
+</main>
+<script>
+'use strict';
+// Chiffres repris du tableau et du graphique précédents, sans simulation supplémentaire.
+const years=[2014,2020,2023,2026,2050];
+const data=[
+ {label:'15–24 ans',color:'#94b2df',values:[247700,130800,275100,289279,240814]},
+ {label:'25–44 ans',color:'#617eaf',values:[1080600,925400,669800,671662,745032]},
+ {label:'45–64 ans',color:'#259a5a',values:[2379700,2426800,2628300,2700343,2506497]},
+ {label:'65–74 ans',color:'#ee9626',values:[450300,498900,525100,558457,764319]},
+ {label:'75 ans et plus',color:'#ac7150',values:[252400,247400,305600,327126,581042]},
+ {label:'Total',color:'#1d7746',values:[4410900,4229300,4404300,4546867,4837705],total:true}
+];
+const W=1086,H=360,left=66,right=1040,top=36,bottom=307,max=5000000;
+const xOf=t=>left+(t-years[0])/(years.at(-1)-years[0])*(right-left);
+const yOf=v=>bottom-v/max*(bottom-top);
+const yearOf=x=>years[0]+(x-left)/(right-left)*(years.at(-1)-years[0]);
+const fmt=v=>Math.round(v).toLocaleString('fr-FR');
+const svg=document.querySelector('.chart svg'),chart=svg.parentElement,axes=document.querySelector('#axes'),curves=document.querySelector('#curves'),selection=document.querySelector('#selection');
+const reveal=document.querySelector('#reveal-rect'),legend=document.querySelector('#legend'),readout=document.querySelector('#readout'),yearSelect=document.querySelector('#year');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const node=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);parent.append(node);return node}
+function text(parent,x,y,label,attrs={}){const node=el('text',{x,y,...attrs},parent);node.textContent=label;return node}
+el('rect',{x:xOf(2023),y:top,width:right-xOf(2023),height:bottom-top,fill:'#94b2df',opacity:.075},axes);
+for(let v=0;v<=max;v+=1000000){el('line',{x1:left,x2:right,y1:yOf(v),y2:yOf(v),class:'grid'},axes);text(axes,left-12,yOf(v)+4,v/1000000+' M',{'text-anchor':'end'})}
+el('line',{x1:left,x2:right,y1:bottom,y2:bottom,class:'axis'},axes);
+el('line',{x1:xOf(2023),x2:xOf(2023),y1:top,y2:bottom,stroke:'#92958d','stroke-dasharray':'4 5'},axes);
+text(axes,left,18,'ENQUÊTES', {class:'zone-label'});text(axes,xOf(2023)+14,18,'SCÉNARIO DÉMOGRAPHIQUE', {class:'zone-label'});
+for(const t of years)text(axes,xOf(t),bottom+26,String(t),{'text-anchor':'middle'});
+text(axes,right,bottom+47,'Années de référence',{'text-anchor':'end'});
+function interpolate(s,t){let i=0;while(i<years.length-2&&t>years[i+1])i++;const f=Math.max(0,Math.min(1,(t-years[i])/(years[i+1]-years[i])));return s.values[i]+f*(s.values[i+1]-s.values[i])}
+// Inclure chaque année de référence exactement dans l'échantillonnage SVG.
+const sampleYears=years.flatMap((t,i)=>i===years.length-1?[t]:Array.from({length:Math.ceil((years[i+1]-t)*8)},(_,j)=>t+j/8));
+const split=sampleYears.indexOf(2023), refIndices=years.map(t=>sampleYears.indexOf(t));
+const hoverConfig={radius:115,gap:16,neighborGap:3,hitRadius:19,easingMs:65};
+let pointer=null,active=null,locked=null,hoverFrame=0,last=0,frame=0;
+const lines=data.map(s=>{
+ const points=sampleYears.map(t=>[xOf(t),yOf(interpolate(s,t))]);
+ const group=el('g',{},curves);const baseWidth=s.total?2.4:1.5;
+ const attrs={fill:'none',stroke:s.color,'stroke-width':baseWidth,'vector-effect':'non-scaling-stroke','stroke-linejoin':'round','stroke-linecap':'round'};
+ const past=el('path',attrs,group),future=el('path',{...attrs,'stroke-dasharray':'5 5'},group);
+ const markers=years.map((t,i)=>el('circle',{cx:xOf(t),cy:yOf(s.values[i]),r:s.total?3.5:2.7,fill:t>2023?'#fbfaf7':s.color,stroke:s.color,'stroke-width':1.4,'vector-effect':'non-scaling-stroke'},group));
+ const button=document.createElement('button');button.type='button';button.setAttribute('aria-pressed','false');button.dataset.total=Boolean(s.total);button.style.setProperty('--series-color',s.color);const sw=document.createElement('span');sw.className='swatch';button.append(sw,document.createTextNode(s.label));legend.append(button);
+ const line={...s,points,group,past,future,markers,button,offsets:new Float32Array(points.length),baseOpacity:s.total?1:.86,opacity:s.total?1:.86,baseWidth,width:baseWidth};
+ button.addEventListener('click',()=>{locked=locked===line?null:line;pointer=null;active=locked;updateReadout();wake()});
+ return line;
+});
+function pathFor(line,start,end){let d='';for(let j=start;j<=end;j++){const [x,y]=line.points[j];d+=`${j===start?'M':'L'}${x.toFixed(2)} ${(y+line.offsets[j]).toFixed(2)}`}return d}
+function draw(line){line.past.setAttribute('d',pathFor(line,0,split));line.future.setAttribute('d',pathFor(line,split,line.points.length-1));line.group.setAttribute('opacity',line.opacity);for(const p of [line.past,line.future])p.setAttribute('stroke-width',line.width);line.markers.forEach((m,i)=>m.setAttribute('cy',line.points[refIndices[i]][1]+line.offsets[refIndices[i]]))}
+// Hit-test sur la géométrie réellement affichée, comme le fichier Mintlify fourni.
+function valueAt(line,x,deformed=false){const pts=line.points;let lo=0,hi=pts.length-1;while(hi-lo>1){const mid=(lo+hi)>>1;if(pts[mid][0]<=x)lo=mid;else hi=mid}const a=pts[lo],b=pts[hi],t=Math.max(0,Math.min(1,(x-a[0])/(b[0]-a[0])));const ya=a[1]+(deformed?line.offsets[lo]:0),yb=b[1]+(deformed?line.offsets[hi]:0);return ya+(yb-ya)*t}
+function wake(){if(!hoverFrame){last=0;hoverFrame=requestAnimationFrame(animateHover)}}
+function clearHover(){pointer=null;active=locked;updateReadout();wake()}
+svg.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const r=svg.getBoundingClientRect();const x=(e.clientX-r.left)*W/r.width,y=(e.clientY-r.top)*H/r.height;if(x<left||x>right||x>Number(reveal.getAttribute('width'))||y<top-12||y>bottom+8){clearHover();return}pointer={x,y,scaleY:r.height/H,scaleX:r.width/W};wake()});
+svg.addEventListener('pointerleave',clearHover);svg.addEventListener('pointercancel',clearHover);window.addEventListener('blur',clearHover);
+const guide=el('line',{class:'year-selected',y1:top,y2:bottom,visibility:'hidden'},selection);
+const marker=el('circle',{r:5,fill:'none',stroke:'currentColor','stroke-width':1.7,visibility:'hidden','vector-effect':'non-scaling-stroke'},selection);
+let lastReadout='';
+function updateReadout(){const line=active||lines.at(-1);const t=pointer&&active?yearOf(pointer.x):Number(yearSelect.value);const exact=years.find(a=>Math.abs(a-t)<0.12);const year=exact??Math.round(t);const v=exact!==undefined?line.values[years.indexOf(exact)]:interpolate(line,t);const status=exact!==undefined?(exact<=2023?'Estimation d’enquête':'Scénario préliminaire'):(t<2023?'Interpolation entre enquêtes':'Interpolation du scénario');const label=active?line.label:'Total';const displayed=exact!==undefined?fmt(v):'≈ '+fmt(Math.round(v/1000)*1000);const key=[label,year,displayed,status].join('|');if(key!==lastReadout){readout.replaceChildren();const desc=document.createElement('div'),lab=document.createElement('span'),sm=document.createElement('small'),strong=document.createElement('strong'),period=document.createElement('span');lab.className='label';lab.textContent=label;sm.textContent=active?'Nombre d’aidant(e)s':'Ensemble des tranches d’âge';desc.append(lab,document.createElement('br'),sm);strong.textContent=displayed;period.className='period';period.textContent=(exact===undefined?'Vers ':'')+year+' · '+status;readout.append(desc,strong,period);lastReadout=key}const show=Boolean(active)&&xOf(t)<=Number(reveal.getAttribute('width'));guide.setAttribute('visibility',show?'visible':'hidden');marker.setAttribute('visibility',show?'visible':'hidden');if(show){guide.setAttribute('x1',xOf(t));guide.setAttribute('x2',xOf(t));marker.setAttribute('cx',xOf(t));marker.setAttribute('cy',valueAt(line,xOf(t),true));marker.setAttribute('stroke',line.color)}lines.forEach(s=>s.button.setAttribute('aria-pressed',String(s===locked)))}
+function animateHover(now){hoverFrame=0;const dt=last?Math.min(now-last,50):16.7;last=now;const alpha=reduced.matches?1:1-Math.exp(-dt/hoverConfig.easingMs);const shifts=new Map();if(pointer&&pointer.x<=Number(reveal.getAttribute('width'))){const {x,y,scaleY}=pointer;const distances=lines.map(line=>({line,d:Math.abs(valueAt(line,x,true)-y)*scaleY})).sort((a,b)=>a.d-b.d);const nearest=distances[0],previous=distances.find(v=>v.line===active);active=nearest.d>hoverConfig.hitRadius?locked:(previous&&previous.d<=nearest.d+2&&previous.d<=hoverConfig.hitRadius?active:nearest.line)}else active=locked;
+ // Effet de répulsion gaussienne du prototype original. Le tracé ciblé garde sa géométrie.
+ const focus=pointer&&active?pointer:locked?{x:xOf(Number(yearSelect.value)),scaleX:svg.getBoundingClientRect().width/W,scaleY:svg.getBoundingClientRect().height/H}:null;
+ if(focus&&active&&!reduced.matches){const ordered=lines.map(line=>({line,y:valueAt(line,focus.x)})).sort((a,b)=>a.y-b.y);const at=ordered.findIndex(v=>v.line===active);const gap=hoverConfig.gap/focus.scaleY,small=hoverConfig.neighborGap/focus.scaleY;for(const direction of [-1,1]){let edge=ordered[at].y;for(let i=at+direction;i>=0&&i<ordered.length;i+=direction){const item=ordered[i],minimum=i===at+direction?gap:small;const target=direction<0?Math.min(item.y,edge-minimum):Math.max(item.y,edge+minimum);shifts.set(item.line,target-item.y);edge=target}}}
+ chart.style.cursor=pointer&&active?'crosshair':'';let moving=false;for(const line of lines){const shift=shifts.get(line)||0,targetOpacity=active?(line===active?1:line.baseOpacity*.28):line.baseOpacity,targetWidth=line===active?line.baseWidth+.8:line.baseWidth;line.opacity+=(targetOpacity-line.opacity)*alpha;line.width+=(targetWidth-line.width)*alpha;if(Math.abs(targetOpacity-line.opacity)<.002)line.opacity=targetOpacity;else moving=true;if(Math.abs(targetWidth-line.width)<.01)line.width=targetWidth;else moving=true;for(let j=0;j<line.points.length;j++){const x=line.points[j][0],distance=focus?(x-focus.x)*focus.scaleX/hoverConfig.radius:0;const target=shift*Math.exp(-.5*distance*distance);let next=line.offsets[j]+(target-line.offsets[j])*alpha;if(Math.abs(target-next)<.025)next=target;else moving=true;if(Math.abs(next)<.0001)next=0;line.offsets[j]=next}draw(line)}updateReadout();if(moving)hoverFrame=requestAnimationFrame(animateHover)}
+function play(){cancelAnimationFrame(frame);pointer=null;locked=null;active=null;lines.forEach(line=>{line.offsets.fill(0);line.opacity=line.baseOpacity;line.width=line.baseWidth;draw(line)});updateReadout();if(reduced.matches){reveal.setAttribute('width',W);return}reveal.setAttribute('width',0);let start;function tick(now){start??=now;const p=Math.min(1,(now-start)/1800);reveal.setAttribute('width',W*(1-Math.pow(1-p,3)));if(p<1)frame=requestAnimationFrame(tick)}frame=requestAnimationFrame(tick)}
+yearSelect.addEventListener('change',()=>{pointer=null;active=locked;updateReadout();wake()});document.querySelector('#reset').addEventListener('click',()=>{locked=null;clearHover()});document.querySelector('#replay').addEventListener('click',play);reduced.addEventListener('change',()=>{if(reduced.matches){cancelAnimationFrame(frame);reveal.setAttribute('width',W)}wake()});
+const table=document.querySelector('#table');const head=table.createTHead().insertRow();for(const t of ['Tranche d’âge',...years.map(y=>y+(y>2023?'*':''))]){const th=document.createElement('th');th.scope='col';th.textContent=t;head.append(th)}const tbody=table.createTBody();for(const s of data){const tr=tbody.insertRow();const th=document.createElement('th');th.scope='row';th.textContent=s.label;tr.append(th);s.values.forEach(v=>tr.insertCell().textContent=fmt(v))}
+lines.forEach(draw);play();
+</script></body></html>

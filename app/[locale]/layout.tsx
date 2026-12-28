@@ -55,8 +55,8 @@ export async function generateMetadata({ // récupère la langue courante depuis
 
     title: {
       default: isFrench //définit le titre par défaut pour chaque langue
-        ? "T-IA-KI — Une plateforme pour les aidant(e)s"
-        : "T-IA-KI — Una plataforma para personas cuidadoras",
+        ? "T-IA-KI | Une plateforme pour les aidant(e)s"
+        : "T-IA-KI | Una plataforma para personas cuidadoras",
       template: "%s | T-IA-KI", // permettra plus tard de générer automatiquement des titres tels que Ressources
     },
 

@@ -1,0 +1,94 @@
+{
+  "hero": {
+    "title": "Des compétences diverses, une ambition commune",
+    "description": "Neuf partenaires français et espagnols réunissent leurs connaissances, leurs expériences et leurs savoir-faire pour construire des solutions innovantes au service des aidant(e)s et des personnes accompagnées.",
+    "image": {
+      "src": "/images/photos/consortium.webp",
+      "alt": "photo des partenaires dans le consortium"
+    }
+  },
+  "overview": {
+    "title": "Un consortium transfrontalier",
+    "description": "T-IA-KI rassemble des acteurs issus de la recherche, de l’enseignement supérieur, du numérique, du secteur associatif et de l’accompagnement médico-social. Leur diversité constitue une force pour répondre collectivement aux enjeux de l’aidance.",
+    "labels": {
+      "partners": "Partenaires",
+      "countries": "Pays",
+      "regions": "Régions"
+    }
+  },
+  "lead": {
+    "title": "Le chef de file du projet",
+    "description": "La coordination du projet T-IA-KI repose sur une organisation commune permettant d’assurer la cohérence des actions, la collaboration entre les partenaires et le suivi des objectifs du projet.",
+    "roleLabel": "Chef de file",
+    "contributionLabel": "Son rôle dans T-IA-KI",
+    "expertiseLabel": "Domaines d’expertise",
+    "websiteLinkLabel": "Découvrir l’établissement"
+  },
+  "directory": {
+    "title": "Les partenaires du projet",
+    "description": "Chaque partenaire apporte une expertise spécifique et contribue, à travers ses compétences et son expérience de terrain, à la conception, au développement et à la diffusion des solutions proposées par T-IA-KI.",
+    "leadRoleLabel": "Chef de file",
+    "countryLabels": {
+      "france": "France",
+      "spain": "Espagne"
+    },
+    "animationLabels": {
+      "stop": "Arrêter l’animation",
+      "restart": "Relancer l’animation"
+    },
+    "contributionLabel": "Contribution au projet",
+    "expertiseLabel": "Domaines d’expertise",
+    "websiteLinkLabel": "Visiter le site officiel"
+  },
+  "collaboration": {
+    "title": "Des expertises qui se complètent",
+    "description": "La force de T-IA-KI réside dans la complémentarité de ses partenaires. En réunissant des compétences scientifiques, humaines, pédagogiques et technologiques, le consortium souhaite construire des solutions adaptées aux besoins réels des aidant(e)s.",
+    "items": {
+      "research": {
+        "title": "Recherche et innovation",
+        "description": "Mobiliser les connaissances scientifiques, les méthodes de recherche et les compétences en intelligence artificielle pour concevoir et évaluer des solutions adaptées aux besoins des utilisateurs."
+      },
+      "care": {
+        "title": "Accompagnement et expertise de terrain",
+        "description": "S’appuyer sur l’expérience des associations et des professionnels de l’accompagnement pour mieux comprendre les réalités quotidiennes des aidant(e)s et des personnes accompagnées."
+      },
+      "technology": {
+        "title": "Technologie et développement numérique",
+        "description": "Transformer les besoins identifiés en fonctionnalités numériques accessibles, en mobilisant les compétences en ingénierie logicielle, en ergonomie et en conception de solutions innovantes."
+      },
+      "training": {
+        "title": "Formation et transfert de connaissances",
+        "description": "Faciliter le partage des bonnes pratiques, la transmission des savoir-faire et le développement des compétences des aidant(e)s et des professionnels à travers des ressources et des activités de formation."
+      }
+    },
+    "animationLabels": {
+      "stop": "Arrêter l’animation",
+      "restart": "Relancer l’animation"
+    }
+  },
+  "funding": {
+    "title": "Un projet soutenu par l’Union européenne",
+    "description": "T-IA-KI bénéficie d’un soutien européen destiné à favoriser la coopération transfrontalière, l’innovation sociale et l’amélioration de l’accompagnement des personnes en situation de dépendance.",
+    "budget": {
+      "total": 1782071.3,
+      "coFundingRate": 65,
+      "currency": "EUR"
+    },
+    "period": {
+      "startDate": "2026-01-01",
+      "endDate": "2028-12-31"
+    },
+    "labels": {
+      "totalBudget": "Budget global du projet",
+      "europeanFunding": "Cofinancement FEDER",
+      "duration": "Période du projet"
+    },
+    "programme": {
+      "name": "Interreg POCTEFA 2021-2027",
+      "description": "Le programme Interreg VI-A Espagne-France-Andorre (POCTEFA 2021-2027) a pour objectif de renforcer l’intégration économique et sociale de la zone frontalière entre l’Espagne, la France et l’Andorre.",
+      "websiteUrl": "https://www.poctefa.eu/fr/",
+      "websiteLinkLabel": "Découvrir le programme POCTEFA"
+    },
+    "fundingStatement": "Le projet T-IA-KI (EFA238/06) est cofinancé à 65 % par l’Union européenne dans le cadre du programme Interreg VI-A Espagne-France-Andorre (POCTEFA 2021-2027)."
+  }
+}

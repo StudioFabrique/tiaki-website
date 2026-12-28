@@ -1,0 +1,94 @@
+{
+  "hero": {
+    "title": "Diversas competencias, una ambición común",
+    "description": "Nueve entidades socias de Francia y España reúnen sus conocimientos, experiencias y competencias para desarrollar soluciones innovadoras al servicio de las personas cuidadoras y de las personas atendidas.",
+    "image": {
+      "src": "/images/photos/consortium.webp",
+      "alt": "foto de las personas del consortium"
+    }
+  },
+  "overview": {
+    "title": "Un consorcio transfronterizo",
+    "description": "T-IA-KI reúne a entidades del ámbito de la investigación, la educación superior, la tecnología digital, el sector asociativo y la atención sociosanitaria. Su diversidad constituye una fortaleza para responder colectivamente a los retos del cuidado.",
+    "labels": {
+      "partners": "Entidades socias",
+      "countries": "Países",
+      "regions": "Regiones"
+    }
+  },
+  "lead": {
+    "title": "La entidad coordinadora del proyecto",
+    "description": "La coordinación del proyecto T-IA-KI se basa en una organización común que permite garantizar la coherencia de las acciones, la colaboración entre las entidades socias y el seguimiento de los objetivos del proyecto.",
+    "roleLabel": "Entidad coordinadora",
+    "contributionLabel": "Su papel en T-IA-KI",
+    "expertiseLabel": "Ámbitos de especialización",
+    "websiteLinkLabel": "Conocer la institución"
+  },
+  "directory": {
+    "title": "Las entidades socias del proyecto",
+    "description": "Cada entidad aporta conocimientos especializados y contribuye, a través de sus competencias y su experiencia práctica, al diseño, desarrollo y difusión de las soluciones propuestas por T-IA-KI.",
+    "leadRoleLabel": "Jefe de fila",
+    "countryLabels": {
+      "france": "Francia",
+      "spain": "España"
+    },
+    "animationLabels": {
+      "stop": "Detener la animación",
+      "restart": "Reanudar la animación"
+    },
+    "contributionLabel": "Contribución al proyecto",
+    "expertiseLabel": "Ámbitos de especialización",
+    "websiteLinkLabel": "Visitar el sitio web oficial"
+  },
+  "collaboration": {
+    "title": "Competencias que se complementan",
+    "description": "La fortaleza de T-IA-KI reside en la complementariedad de sus entidades socias. Al reunir competencias científicas, humanas, pedagógicas y tecnológicas, el consorcio pretende desarrollar soluciones adaptadas a las necesidades reales de las personas cuidadoras.",
+    "items": {
+      "research": {
+        "title": "Investigación e innovación",
+        "description": "Movilizar los conocimientos científicos, los métodos de investigación y las competencias en inteligencia artificial para diseñar y evaluar soluciones adaptadas a las necesidades de las personas usuarias."
+      },
+      "care": {
+        "title": "Atención y experiencia práctica",
+        "description": "Aprovechar la experiencia de las asociaciones y de los profesionales de la atención para comprender mejor la realidad cotidiana de las personas cuidadoras y de las personas atendidas."
+      },
+      "technology": {
+        "title": "Tecnología y desarrollo digital",
+        "description": "Transformar las necesidades identificadas en funcionalidades digitales accesibles, movilizando competencias en ingeniería de software, ergonomía y diseño de soluciones innovadoras."
+      },
+      "training": {
+        "title": "Formación y transferencia de conocimientos",
+        "description": "Facilitar el intercambio de buenas prácticas, la transmisión de conocimientos y el desarrollo de competencias de las personas cuidadoras y de los profesionales mediante recursos y actividades formativas."
+      }
+    },
+    "animationLabels": {
+      "stop": "Detener la animación",
+      "restart": "Reanudar la animación"
+    }
+  },
+  "funding": {
+    "title": "Un proyecto respaldado por la Unión Europea",
+    "description": "T-IA-KI cuenta con el apoyo europeo destinado a fomentar la cooperación transfronteriza, la innovación social y la mejora de la atención a las personas en situación de dependencia.",
+    "budget": {
+      "total": 1782071.3,
+      "coFundingRate": 65,
+      "currency": "EUR"
+    },
+    "period": {
+      "startDate": "2026-01-01",
+      "endDate": "2028-12-31"
+    },
+    "labels": {
+      "totalBudget": "Presupuesto global del proyecto",
+      "europeanFunding": "Cofinanciación FEDER",
+      "duration": "Periodo del proyecto"
+    },
+    "programme": {
+      "name": "Interreg POCTEFA 2021-2027",
+      "description": "El programa Interreg VI-A España-Francia-Andorra (POCTEFA 2021-2027) tiene como objetivo reforzar la integración económica y social de la zona fronteriza entre España, Francia y Andorra.",
+      "websiteUrl": "https://www.poctefa.eu/",
+      "websiteLinkLabel": "Conocer el programa POCTEFA"
+    },
+    "fundingStatement": "El proyecto T-IA-KI (EFA238/06) está cofinanciado al 65 % por la Unión Europea a través del programa Interreg VI-A España-Francia-Andorra (POCTEFA 2021-2027)."
+  }
+}

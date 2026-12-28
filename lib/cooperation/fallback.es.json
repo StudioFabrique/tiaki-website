@@ -1,0 +1,130 @@
+{
+  "hero": {
+    "title": "Más allá de las fronteras, soluciones comunes",
+    "description": "T-IA-KI reúne a entidades francesas y españolas en torno a un objetivo común: mejorar la vida cotidiana de las personas cuidadoras mediante el intercambio de conocimientos, experiencias y competencias.",
+    "image": {
+      "src": "/images/photos/pyrernees-hero.webp",
+      "alt": "los Pirineos"
+    }
+  },
+  "context": {
+    "title": "Retos comunes, enfoques complementarios",
+    "description": "A ambos lados de los Pirineos, las personas cuidadoras se enfrentan a dificultades similares: falta de recursos adaptados, aislamiento, desgaste físico y emocional, y acceso limitado a conocimientos especializados. Las experiencias y prácticas desarrolladas en ambos países representan una oportunidad para construir nuevas respuestas de manera conjunta.",
+    "countries": {
+      "france": {
+        "title": "Francia",
+        "description": "Las redes asociativas y las entidades de apoyo participantes en Francia aportan su experiencia en el acompañamiento integral de las personas cuidadoras y en la identificación de sus necesidades.",
+        "strengths": [
+          "Apoyo integral a las personas cuidadoras",
+          "Movilización de redes asociativas",
+          "Identificación de las necesidades de las familias",
+          "Diseño participativo y desarrollo digital"
+        ]
+      },
+      "spain": {
+        "title": "España",
+        "description": "Las entidades socias españolas aportan sus conocimientos científicos, sus competencias especializadas y su experiencia en el acompañamiento de las personas en situación de dependencia.",
+        "strengths": [
+          "Investigación y conocimientos médicos",
+          "Actividad física adaptada y personalizada",
+          "Acompañamiento de personas con discapacidad",
+          "Innovación digital al servicio de la autonomía"
+        ]
+      }
+    },
+    "complementarity": {
+      "title": "La complementariedad al servicio de las personas cuidadoras",
+      "description": "Al reunir estas diferentes competencias, T-IA-KI busca favorecer la transferencia de conocimientos, facilitar el acceso a los recursos y desarrollar soluciones comunes adaptadas a las necesidades de la vida cotidiana."
+    },
+    "note": "Las competencias presentadas corresponden a las movilizadas en el marco del proyecto T-IA-KI. No constituyen una comparación exhaustiva de los sistemas sanitarios y de atención de Francia y España."
+  },
+  "territories": {
+    "title": "Un proyecto arraigado en los territorios",
+    "description": "T-IA-KI cuenta con una red de entidades socias presentes en distintas regiones francesas y españolas. Esta diversidad territorial permite tener en cuenta diferentes realidades sociales, sanitarias y organizativas.",
+    "countries": {
+      "france": {
+        "title": "Francia",
+        "territories": [
+          {
+            "id": "nouvelle-aquitaine",
+            "name": "Nueva Aquitania",
+            "description": "Los Pirineos Atlánticos constituyen un territorio clave del proyecto, que reúne a diversas entidades asociativas, tecnológicas y de investigación."
+          },
+          {
+            "id": "occitanie",
+            "name": "Occitania",
+            "description": "El departamento de Alto Garona contribuye a la movilización de las redes de apoyo y al intercambio de experiencias relacionadas con las enfermedades neurodegenerativas."
+          }
+        ]
+      },
+      "spain": {
+        "title": "España",
+        "territories": [
+          {
+            "id": "navarre",
+            "name": "Navarra",
+            "description": "Un territorio que aporta sus competencias en investigación biomédica, actividad física adaptada y desarrollo de programas personalizados."
+          },
+          {
+            "id": "basque-country",
+            "name": "País Vasco",
+            "description": "Gipuzkoa contribuye al proyecto mediante competencias digitales orientadas al acompañamiento y al bienestar de las personas."
+          },
+          {
+            "id": "aragon",
+            "name": "Aragón",
+            "description": "La provincia de Zaragoza participa en la movilización de profesionales, personas cuidadoras y entidades de apoyo."
+          },
+          {
+            "id": "catalonia",
+            "name": "Cataluña",
+            "description": "La presencia de una entidad socia en Barcelona amplía las competencias del consorcio en los ámbitos de la discapacidad y la inclusión."
+          }
+        ]
+      }
+    },
+    "mapLabel": "Mapa de las regiones francesas y españolas en las que se encuentran las entidades socias del proyecto T-IA-KI.",
+    "note": "Las regiones presentadas corresponden a los territorios en los que están implantadas las entidades socias. Las acciones y las actividades piloto del proyecto pueden desarrollarse en ámbitos geográficos más específicos dentro de estos territorios."
+  },
+  "pillars": {
+    "title": "Los pilares de nuestra cooperación",
+    "description": "La cooperación transfronteriza de T-IA-KI se basa en cuatro ejes complementarios que permiten transformar los conocimientos y las experiencias sobre el terreno en soluciones comunes.",
+    "items": {
+      "knowledgeSharing": {
+        "title": "Compartir conocimientos",
+        "description": "Poner en común los conocimientos científicos, médicos, sociales y tecnológicos para hacerlos más accesibles a las personas cuidadoras y a los profesionales."
+      },
+      "bestPractices": {
+        "title": "Intercambiar buenas prácticas",
+        "description": "Identificar, poner en valor y transmitir las prácticas desarrolladas en ambos países, especialmente en los ámbitos de la rehabilitación, la actividad física adaptada, la nutrición y la optometría."
+      },
+      "coCreation": {
+        "title": "Crear soluciones de forma conjunta",
+        "description": "Implicar a las personas cuidadoras, los profesionales y las asociaciones en las distintas etapas de diseño, desarrollo y evaluación de las herramientas para responder a las necesidades reales de los usuarios."
+      },
+      "digitalInnovation": {
+        "title": "Innovar a través de la tecnología digital",
+        "description": "Desarrollar una plataforma digital común y explorar las posibilidades que ofrece la inteligencia artificial para facilitar la organización de la vida cotidiana, el acceso a los recursos y la comunicación con los profesionales."
+      }
+    }
+  },
+  "funding": {
+    "title": "Una cooperación respaldada por Europa",
+    "description": "T-IA-KI forma parte de una iniciativa europea de cooperación territorial orientada a construir respuestas comunes a los retos sociales y territoriales.",
+    "programme": {
+      "name": "Interreg POCTEFA 2021-2027",
+      "description": "El programa Interreg VI-A España-Francia-Andorra (POCTEFA 2021-2027) apoya los proyectos de cooperación transfronteriza y contribuye a reforzar la integración económica y social de los territorios situados a ambos lados de los Pirineos.",
+      "websiteUrl": "https://www.poctefa.eu/",
+      "websiteLinkLabel": "Descubrir el programa POCTEFA"
+    },
+    "funding": {
+      "title": "Un proyecto cofinanciado por la Unión Europea",
+      "description": "El proyecto T-IA-KI (EFA238/06) está cofinanciado al 65 % por la Unión Europea en el marco del programa Interreg VI-A España-Francia-Andorra (POCTEFA 2021-2027), a través del Fondo Europeo de Desarrollo Regional (FEDER)."
+    }
+  },
+  "partnersCTA": {
+    "title": "Competencias diversas, un objetivo común",
+    "description": "Asociaciones, entidades de investigación, organizaciones de apoyo y expertos en tecnología digital unen sus competencias para construir soluciones adaptadas a las necesidades de las personas cuidadoras. Descubre las entidades que participan en esta cooperación, sus funciones y sus contribuciones al proyecto.",
+    "ctaLabel": "Descubrir las entidades socias"
+  }
+}
