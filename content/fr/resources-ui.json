@@ -1,8 +1,8 @@
 {
   "hero": {
-    "title": "Ressources pour les aidant(e)s",
-    "description": "Retrouvez des aides, démarches, organismes, associations et guides utiles pour vous accompagner au quotidien.",
-    "searchPlaceholder": "Rechercher une aide, un organisme, un guide..."
+    "title": "Droits et démarches",
+  "description": "Retrouvez les aides financières, les droits, les démarches administratives et les dispositifs d'accompagnement destinés aux aidant(e)s et à leurs proches en France et en Espagne.",
+  "searchPlaceholder": "Rechercher une aide, un organisme, une démarche..."
   },
   "countrySelector": {
     "title": "Choisissez votre territoire",

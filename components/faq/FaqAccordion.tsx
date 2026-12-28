@@ -10,28 +10,41 @@ import {
   AccordionContent,
 } from "@/components/ui/accordion"
 
-type ContactFAQProps = {
+
+
+type FaqAccordionProps = {
   content: ContactFAQContent
   questions: FAQ[]
+  headingLevel?: "h1" | "h2"
 }
 
-export function ContactFAQ({ content, questions }: ContactFAQProps) {
+export function FaqAccordion({
+  content,
+  questions,
+  headingLevel = "h2",
+}: FaqAccordionProps) {
+  const Heading = headingLevel
+
   const midpoint = Math.ceil(questions.length / 2)
 
   const columns = [questions.slice(0, midpoint), questions.slice(midpoint)]
 
   return (
-    <section aria-labelledby="contact-faq-title" className="pb-16 sm:pb-24">
+    <section
+      aria-labelledby="faq-title"
+      className={headingLevel === "h1" ? "py-12 sm:py-16" : "pb-16 sm:pb-24"}
+    >
+      {" "}
       <Container>
         <div className="grid gap-8 rounded-3xl border border-border bg-background p-6 sm:p-8 lg:grid-cols-3 lg:gap-10 lg:p-10">
           {/* Colonne 1 : titre et introduction */}
           <div className="max-w-sm">
-            <h2
-              id="contact-faq-title"
+            <Heading
+              id="faq-title"
               className="font-heading text-2xl font-bold text-foreground sm:text-3xl"
             >
               {content.title}
-            </h2>
+            </Heading>
 
             <p className="mt-4 text-base leading-7 text-muted-foreground">
               {content.description}

@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "¿Soy una persona cuidadora?",
+    "paragraphs": [
+      "¿Acompañas a tu pareja, a un familiar, a un hijo, a un amigo o a un vecino debido a una enfermedad, una discapacidad o una pérdida de autonomía?",
+      "¿Le proporcionas regularmente ayuda, compañía, apoyo emocional o asistencia en las actividades de la vida cotidiana?",
+      "Puede que para ti esto resulte natural. Sin embargo, esta ayuda te convierte en una persona cuidadora."
+    ]
+  },
+  "definition": {
+    "title": "¿Qué es una persona cuidadora?",
+    "description": "Una persona cuidadora es aquella que proporciona, de forma regular, no profesional y no remunerada, ayuda o acompañamiento a una persona de su entorno debido a una enfermedad, una discapacidad o una pérdida de autonomía.",
+    "requirementsTitle": "No es necesario:",
+    "requirements": [
+      "Vivir con la persona a la que acompañas.",
+      "Tener un vínculo de parentesco con ella.",
+      "Acompañarla todos los días.",
+      "Prestar cuidados sanitarios.",
+      "Haber dejado tu actividad profesional.",
+      "Contar con un reconocimiento administrativo para considerarte una persona cuidadora."
+    ]
+  },
+  "profiles": {
+    "title": "¿Qué significa ser una persona cuidadora en la práctica?",
+    "subtitle": "No existe un único perfil de persona cuidadora",
+    "paragraphs": [
+      "Ser una persona cuidadora no depende de tu edad ni de tu situación personal, familiar o profesional. Puedes ser joven, estudiante, estar trabajando, en situación de desempleo o de jubilación.",
+      "Puedes acompañar a tu pareja, a tu hijo, a tu padre o a tu madre, a tu hermano o a tu hermana, a un abuelo, a otro miembro de tu familia, pero también a un amigo o a un vecino.",
+      "Puedes vivir con la persona a la que acompañas, cerca de ella o a distancia, ser su persona cuidadora principal o compartir este papel con otras personas.",
+      "Tu acompañamiento puede adoptar diferentes formas y evolucionar con el tiempo, en función de las necesidades de tu ser querido y de tu propia situación."
+    ],
+    "conclusion": "Cada situación de cuidados es única. Independientemente de tu edad, de tu vínculo con la persona a la que acompañas o del tiempo que le dediques, tu papel merece ser reconocido y apoyado."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "Suis-je aidant ?",
+    "paragraphs": [
+      "Vous accompagnez votre conjoint, un parent, un enfant, un ami ou un voisin en raison d’une maladie, d’un handicap ou d’une perte d’autonomie ?",
+      "Vous lui apportez régulièrement une aide, une présence, un soutien moral ou une assistance dans les activités de la vie quotidienne ?",
+      "Pour vous, cela semble peut-être naturel. Pourtant, cette aide fait de vous un proche aidant."
+    ]
+  },
+  "definition": {
+    "title": "Qu’est-ce qu’un aidant ?",
+    "description": "Un proche aidant est une personne qui apporte, de manière régulière et à titre non professionnel et non rémunéré, une aide ou un accompagnement à une personne de son entourage en raison d’une maladie, d’un handicap ou d’une perte d’autonomie.",
+    "requirementsTitle": "Il n’est pas nécessaire :",
+    "requirements": [
+      "D’habiter avec la personne accompagnée.",
+      "D’avoir un lien de parenté avec elle.",
+      "De l’accompagner tous les jours.",
+      "De réaliser des soins.",
+      "D’avoir arrêté son activité professionnelle.",
+      "De bénéficier d’une reconnaissance administrative pour se considérer comme aidant."
+    ]
+  },
+  "profiles": {
+    "title": "Être aidant, concrètement, c’est quoi ?",
+    "subtitle": "Il n’existe pas qu’un seul profil d’aidant",
+    "paragraphs": [
+      "Être aidant ne dépend ni de votre âge, ni de votre situation personnelle, familiale ou professionnelle. Vous pouvez être jeune aidant, étudiant aidant, aidant en activité professionnelle, sans emploi ou retraité.",
+      "Vous pouvez accompagner votre conjoint, votre enfant, votre père ou votre mère, votre frère ou votre sœur, un grand-parent, un autre membre de votre famille, mais aussi un ami ou un voisin.",
+      "Vous pouvez vivre avec la personne que vous accompagnez, à proximité ou à distance, être son aidant principal ou partager ce rôle avec d’autres personnes.",
+      "Votre accompagnement peut prendre différentes formes et évoluer au fil du temps, en fonction des besoins de votre proche et de votre propre situation."
+    ],
+    "conclusion": "Chaque situation d’aidance est unique. Quels que soient votre âge, votre lien avec la personne accompagnée ou le temps que vous lui consacrez, votre rôle mérite d’être reconnu et soutenu."
+  }
+}

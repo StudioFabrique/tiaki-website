@@ -38,7 +38,7 @@ export function UnderstandingPage({ locale }: UnderstandingPageProps) {
       <UnderstandingRecognition content={content.recognition} />
       <UnderstandingSupportSchemes
         content={content.supportSchemes}
-        resourcesHref={getLocalizedPath("resources", locale)}
+        resourcesHref={getLocalizedPath("rights", locale)}
       />
     </>
   )

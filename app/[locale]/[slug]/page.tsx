@@ -16,10 +16,12 @@ import { GlossaryPage } from "@/components/glossary/GlossaryPage"
 import { LegalNoticePage } from "@/components/legal/LegalNoticePage"
 import { TermsPage } from "@/components/legal/TermsPage"
 
+import { CaregiverPage } from "@/components/caregiver/CaregiverPage"
 import { UnderstandingPage } from "@/components/understanding/UnderstandingPage"
 import { CooperationPage } from "@/components/cooperation/CooperationPage"
 import { PartnersPage } from "@/components/partners/PartnersPage"
 import { ContactPage } from "@/components/contact/ContactPage"
+import { FaqPage } from "@/components/faq/FaqPage"
 
 type LocalizedPageProps = {
   params: Promise<{
@@ -89,10 +91,19 @@ export default async function LocalizedPage({
     notFound()
   }
 
-  // Resources
-  if (routeKey === "resources") {
-    return <ResourcesPage locale={locale} country={country} />
-  }
+// Rights and administrative procedures
+if (routeKey === "rights") {
+  return <ResourcesPage locale={locale} country={country} />
+}
+
+// Redirect legacy resources URLs
+if (routeKey === "resources") {
+  const path = getLocalizedPath("rights", locale)
+
+  permanentRedirect(
+    country ? `${path}?country=${encodeURIComponent(country)}` : path
+  )
+}
 
   // Glossary
   if (routeKey === "glossary") {
@@ -124,6 +135,11 @@ export default async function LocalizedPage({
     return <CooperationPage locale={locale} />
   }
 
+  // Caregiver identification
+if (routeKey === "caregiver") {
+  return <CaregiverPage locale={locale} />
+}
+
   // Partners
   if (routeKey === "partners") {
     return <PartnersPage locale={locale} />
@@ -132,6 +148,11 @@ export default async function LocalizedPage({
   if (routeKey === "contact") {
     return <ContactPage locale={locale} />
   }
+
+  // FAQ
+if (routeKey === "faq") {
+  return <FaqPage locale={locale} />
+}
 
   // Pages under development
   return <ComingSoonPage locale={locale} route={routeKey} />

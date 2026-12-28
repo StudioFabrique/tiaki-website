@@ -1,8 +1,8 @@
 {
   "hero": {
-    "title": "Une plateforme pour accompagner celles et ceux qui prennent soin des autres",
-    "description": "T-IA-KI accompagne les aidant(e)s au quotidien grâce à des ressources, des contenus de formation et des outils numériques conçus avec les professionnels du secteur médico-social.",
-    "primaryCta": "Découvrir T-IA-KI",
+    "title": "une plateforme numérique pour accompagner les aidant(e)s",
+"description": "Des informations, des ressources et des outils pratiques pour vous accompagner au quotidien et prendre soin de vous.",
+"primaryCta": "Découvrir T-IA-KI",
     "secondaryCta": "Accéder à la plateforme",
     "benefits": [
       "S'informer",
@@ -10,84 +10,33 @@
       "Mieux prendre soin"
     ]
   },
-  "why": {
-    "title": "Prendre soin d’un proche ne devrait pas vouloir dire tout gérer seul",
-    "description": "Accompagner un proche, c’est faire face à de nombreux défis : un quotidien complexe à organiser, des informations difficiles à trouver, une fatigue grandissante et parfois un sentiment d’isolement.",
-    "items": [
-      {
-        "title": "Un quotidien complexe à organiser",
-        "description": "Entre les soins, les rendez-vous et les démarches administratives, les aidant(e)s doivent jongler avec de nombreuses responsabilités."
-      },
-      {
-        "title": "Des informations difficiles à trouver et à comprendre",
-        "description": "Les aides, les droits et les conseils pratiques sont souvent dispersés et difficiles à identifier."
-      },
-      {
-        "title": "Une fatigue et une charge mentale qui s'accumulent",
-        "description": "Concilier l'accompagnement d'un proche avec sa vie personnelle et professionnelle pourrait devenir épuisant."
-      },
-            {
-        "title": "Un sentiment d'isolement",
-        "description": "Le manque de soutien, de relais et d'échanges peut laisser les aidant(e)s seul(e)s face aux difficultés du quotidien."
-      }
-    ],
-      "aboutCta": "Découvrir le projet T-IA-KI"
-  },
-  "features": {
-  "title": "Un même espace pour mieux accompagner au quotidien",
-  "description": "T-IA-KI rassemble des outils et des ressources pensés pour faciliter le quotidien des aidant(e)s et améliorer la coordination avec les personnes qui les accompagnent.",
-  "items": [
-     {
-      "title": "Ressources & accompagnement",
-      "description": "Accéder à des contenus pratiques, tutoriels, informations et ressources utiles selon les besoins validés par des professionnels."
-    },
-    {
-      "title": "Organisation du quotidien",
-      "description": "Centraliser les rendez-vous, activités, événements et éléments de suivi liés à la vie quotidienne."
-    },
-    {
-      "title": "Expérience personnalisée",
-      "description": "Proposer de contenus adaptés au profil et aux besoins de chaque utilisateur."
-    },
-    {
-      "title": "Échange & Partage",
-      "description": "Échanger avec les autres aidants pour partager vos expérience dans un espace sécurisé et privé"
-    }
-  ]
+"why": {
+  "title": "Vous accompagnez régulièrement un proche ?",
+  "description": "Vous aidez un parent, votre conjoint, un enfant ou un ami dans les gestes du quotidien, ses rendez-vous médicaux ou ses démarches administratives ?",
+  "note": "Même si vous ne vous considérez pas comme aidant(e), vous l'êtes peut-être.",
+  "aboutCta": "Suis-je aidant ?"
 },
-"audiences": {
-  "title": "Pour celles et ceux qui accompagnent, soutiennent et coordonnent",
-  "description": "T-IA-KI s’adresse à l’ensemble des acteurs impliqués dans l’accompagnement au quotidien.",
-  "items": [
-    {
-      "title": "aidant(e)s",
-      "description": "Accéder facilement à des ressources, mieux organiser son quotidien et échanger avec la communauté."
+  "features": {
+  "title": "De quoi avez-vous besoin ?",
+  "items": {
+    "health": {
+      "title": "Santé et bien-être",
+      "description": "Des conseils, des vidéos et des ressources pratiques pour prendre soin de vos proches et de vous-même.",
+      "cta": "Découvrir les ressources"
     },
-    {
-      "title": "Professionnel(le)s",
-      "description": "Partager des connaissances, faciliter les échanges et renforcer la coordination autour des personnes accompagnées."
+    "rights": {
+      "title": "Mes droits et démarches",
+      "description": "Des informations pour connaître vos droits, les aides disponibles et les démarches à effectuer.",
+      "cta": "Consulter les ressources"
     },
-    {
-      "title": "Structures médico-sociales",
-      "description": "Favoriser une meilleure circulation de l’information et rapprocher les différents acteurs de l’accompagnement."
-    },
-    {
-      "title": "Personnes accompagnées",
-      "description": "Bénéficie de ressources favorisant son autonomie et son bien-être grâce à un accompagnement mieux coordonné."
+    "platform": {
+      "title": "Mon T-IA-KI",
+      "description": "Votre espace personnel pour accéder à des outils et des ressources adaptés à vos besoins.",
+      "cta": "Accéder à mon espace"
     }
-  ]
+  }
 },
 
-"cooperation": {
-  "title": "Des deux côtés des Pyrénées, une ambition commune",
-  "description": "Ancré dans la coopération entre les Pyrénées-Atlantiques et la Navarre, T-IA-KI rassemble des partenaires de plusieurs territoires français et espagnols. Ensemble, ils partagent leurs savoir-faire et développent des solutions communes pour mieux accompagner les aidant(e)s.",
-  "items": [
-    "Partager les connaissances et les bonnes pratiques",
-    "Renforcer la coopération entre les acteurs",
-    "Développer ensemble des solutions adaptées aux aidant(e)s"
-  ]
-}
-,
 "stats": {
   "title": "T-IA-KI en quelques chiffres",
   "description": "Un projet transfrontalier soutenu par l’Union européenne pour développer de nouvelles solutions au service des aidant(e)s.",
@@ -118,14 +67,8 @@
   ]
 },
 "funding": {
-  "title": "Un projet européen et transfrontalier",
-  "description": "Le projet T-IA-KI est cofinancé à 65 % par l’Union européenne dans le cadre du programme Interreg VI-A Espagne-France-Andorre (POCTEFA 2021-2027). L’objectif de POCTEFA est de renforcer l’intégration économique et sociale de la région frontalière franco-espagnole-andorrane.",
-  "partnersTitle": "Les partenaires du projet"
-},
-"finalCta": {
-  "title": "Mieux accompagner commence par mieux connecter",
-  "description": "Découvrez comment T-IA-KI rassemble ressources, outils et acteurs pour faciliter le quotidien des aidant(e)s.",
-  "primaryCta": "Découvrir la plateforme",
-  "secondaryCta": "Nous contacter"
+"title": "Un projet européen et transfrontalier",
+"description": "Le projet T-IA-KI est cofinancé à 65 % par l’Union européenne dans le cadre du programme Interreg VI-A Espagne-France-Andorre (POCTEFA 2021-2027). L’objectif de POCTEFA est de renforcer l’intégration économique et sociale de la région frontalière franco-espagnole-andorrane.",
+"partnersTitle": "Les partenaires du projet"
 }
 }

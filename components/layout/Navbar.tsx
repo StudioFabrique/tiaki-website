@@ -16,7 +16,8 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet"
 import { understandingNavigation } from "@/lib/i18n/understanding-navigation"
-import { UnderstandingNavigationMenu } from "@/components/layout/UnderstandingNavigationMenu"
+import { NavigationDropdown } from "@/components/layout/NavigationDropdown"
+import { resourcesNavigation } from "@/lib/i18n/resources-navigation"
 
 import {
   NavigationMenu,
@@ -40,8 +41,8 @@ type NavbarProps = {
 const navigationRoutes = [
   "home",
   "resources",
-  "platform",
   "understanding",
+  "faq",
   "contact",
 ] as const satisfies readonly RouteKey[]
 
@@ -68,10 +69,7 @@ export function Navbar({ locale, currentRoute }: NavbarProps) {
 
   const content = getNavigationContent(locale)
   const understandingContent = understandingNavigation[locale]
-
-  const isAboutActive = understandingContent.items.some(
-    (item) => item.route === currentRoute
-  )
+  const resourcesContent = resourcesNavigation[locale]
 
   const otherLocale: SiteLocale = locale === "fr" ? "es" : "fr"
 
@@ -89,34 +87,52 @@ export function Navbar({ locale, currentRoute }: NavbarProps) {
       )}
     >
       <Container>
-        <div className="flex h-20 items-center justify-between">
+        <div className="flex h-25 items-justify justify-between">
           {/* Logo */}
-          <Link
-            data-a11y-text-link
-            href={getLocalizedPath("home", locale)}
-            className="relative block h-12 w-[100px] shrink-0"
-            aria-label="T-IA-KI"
-          >
-            <Image
-              src="/images/logos/tiaki-logo.png"
-              alt="T-IA-KI"
-              fill
-              priority
-              sizes="150px"
-              className="object-contain object-left"
-            />
-          </Link>
+          {/* Project and funding logos */}
+          <div className="flex shrink-0 items-center gap-3 sm:gap-4">
+            <Link
+              data-a11y-text-link
+              href={getLocalizedPath("home", locale)}
+              className="relative block h-12 w-[85px] shrink-0 sm:w-[100px]"
+              aria-label="T-IA-KI"
+            >
+              <Image
+                src="/images/logos/tiaki-logo.png"
+                alt="T-IA-KI"
+                fill
+                priority
+                sizes="100px"
+                className="object-contain object-left"
+              />
+            </Link>
+
+            <div className="relative h-12 w-[85px] shrink-0 sm:w-[150px]">
+              <Image
+                src="/images/logos/poctefa.png"
+                alt="Interreg POCTEFA"
+                fill
+                sizes="(max-width: 639px) 112px, 150px"
+                className="object-contain"
+              />
+            </div>
+          </div>
 
           {/* Desktop navigation */}
           <NavigationMenu className="hidden lg:flex">
             <NavigationMenuList className="gap-8">
               {navigationRoutes.map((route) => {
-                if (route === "understanding") {
+                if (route === "resources" || route === "understanding") {
                   return (
-                    <UnderstandingNavigationMenu
+                    <NavigationDropdown
                       key={route}
                       locale={locale}
                       currentRoute={currentRoute}
+                      content={
+                        route === "resources"
+                          ? resourcesContent
+                          : understandingContent
+                      }
                     />
                   )
                 }
@@ -204,11 +220,20 @@ export function Navbar({ locale, currentRoute }: NavbarProps) {
                 <nav className="flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto px-4 py-6">
                   {navigationRoutes.map((route, index) => {
                     const isActive = currentRoute === route
-                    if (route === "understanding") {
+                    if (route === "resources" || route === "understanding") {
+                      const groupContent =
+                        route === "resources"
+                          ? resourcesContent
+                          : understandingContent
+
+                      const isGroupActive = groupContent.items.some(
+                        (item) => item.route === currentRoute
+                      )
+
                       return (
                         <details
                           key={route}
-                          open={isAboutActive}
+                          open={isGroupActive}
                           className="group rounded-2xl bg-muted/50"
                         >
                           <summary
@@ -216,7 +241,7 @@ export function Navbar({ locale, currentRoute }: NavbarProps) {
                               "flex min-h-14 cursor-pointer list-none items-center justify-between",
                               "rounded-2xl px-4 py-3 font-heading text-lg font-semibold",
                               "[&::-webkit-details-marker]:hidden",
-                              isAboutActive
+                              isGroupActive
                                 ? "text-foreground"
                                 : "text-muted-foreground"
                             )}
