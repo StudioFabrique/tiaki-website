@@ -21,18 +21,61 @@ export const pageSeo = {
       indexable: false,
     },
   },
-  resources: {
-    fr: {
-      title: "Ressources pour les aidant(e)s",
-      description:
-        "Découvrez des ressources et conseils pour accompagner un proche.",
-    },
-    es: {
-      title: "Recursos para personas cuidadoras",
-      description:
-        "Descubre recursos y consejos para acompañar a un ser querido.",
-    },
+  rights: {
+  fr: {
+    title: "Droits, aides et démarches pour les aidant(e)s",
+    description:
+      "Découvrez les droits des aidant(e)s, les aides financières, les dispositifs d'accompagnement et les démarches administratives en France et en Espagne.",
   },
+  es: {
+    title: "Derechos, ayudas y trámites para personas cuidadoras",
+    description:
+      "Descubre tus derechos, las ayudas económicas, los servicios de apoyo y los trámites administrativos en Francia y España.",
+  },
+},
+
+health: {
+  fr: {
+    title: "Santé et bien-être des aidant(e)s",
+    description:
+      "Découvrez des ressources pour préserver votre santé et votre bien-être en tant qu'aidant(e).",
+    indexable: false,
+  },
+  es: {
+    title: "Salud y bienestar de las personas cuidadoras",
+    description:
+      "Descubre recursos para cuidar tu salud y bienestar como persona cuidadora.",
+    indexable: false,
+  },
+},
+
+caregiver: {
+  fr: {
+    title: "Suis-je aidant ? Comprendre son rôle",
+    description:
+      "Identifiez votre rôle d'aidant(e), comprenez ce qu'est l'aidance et découvrez les informations utiles pour vous accompagner.",
+    indexable: false,
+  },
+  es: {
+    title: "¿Soy una persona cuidadora?",
+    description:
+      "Identifica tu papel como persona cuidadora y descubre información útil para acompañarte.",
+    indexable: false,
+  },
+},
+
+faq: {
+  fr: {
+    title: "Questions fréquentes sur T-IA-KI",
+    description:
+      "Retrouvez les réponses aux questions les plus fréquentes concernant le projet T-IA-KI et ses services.",
+  },
+  es: {
+    title: "Preguntas frecuentes sobre T-IA-KI",
+    description:
+      "Encuentra respuestas a las preguntas más frecuentes sobre el proyecto T-IA-KI y sus servicios.",
+  },
+},
   glossary: {
     fr: {
       title: "Glossaire des termes utiles aux aidant(e)s",

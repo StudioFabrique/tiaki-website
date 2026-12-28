@@ -1,9 +1,12 @@
 {
   "home": "Accueil",
   "platform": "Plateforme",
-   "resources": "Ressources",
+  "resources": "Ressources",
   "about": "À propos",
   "contact": "Contact",
   "appCta": "Accéder à T-IA-KI",
-  "openMenu": "Ouvrir le menu"
+  "openMenu": "Ouvrir le menu",
+  "rights": "Droits et démarches",
+  "health": "Santé et bien-être",
+  "faq": "FAQ"
 }

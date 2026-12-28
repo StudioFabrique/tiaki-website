@@ -1,5 +1,3 @@
-
-
 {
   "title": "Glosario",
   "description": "Consulta las definiciones de los términos utilizados en T-IA-KI para comprender mejor los cuidados y el acompañamiento.",
@@ -36,6 +34,18 @@
       "term": "Profesional sanitario",
       "definition": "Persona que ejerce una profesión sanitaria regulada, como medicina, enfermería o fisioterapia, y que participa en la prevención, la atención o el seguimiento de la salud.",
       "keywords": ["médico", "enfermería", "fisioterapia", "salud"]
+    },
+    {
+      "id": "aidant-familial",
+      "term": "Cuidador/a familiar",
+      "definition": "Miembro de la familia que presta apoyo regular y no profesional a una persona cercana debido a una enfermedad, discapacidad o pérdida de autonomía.",
+      "keywords": [
+        "familia",
+        "cuidador",
+        "cuidados familiares",
+        "cuidados no profesionales",
+        "apoyo familiar"
+      ]
     }
   ]
 }

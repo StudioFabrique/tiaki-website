@@ -14,71 +14,52 @@ export function HomeWhy({ locale }: HomeWhyProps) {
   const { why } = getHomeContent(locale)
 
   return (
-    <section id="pourquoi" className="py-6 sm:py-8 lg:py-12">
+    <section id="pourquoi" className="py-4 sm:py-6">
       <Container>
-        <div className="overflow-hidden rounded-[2rem] bg-tiaki-green/10 text-foreground">
-          {/* Introduction */}
-          <div className="max-w-7xl px-7 pt-9 sm:px-10 sm:pt-11 lg:px-12 lg:pt-12">
-            <h2 className="font-heading text-4xl leading-[0.98] font-bold tracking-[-0.045em] sm:text-5xl lg:text-6xl">
+        <div
+          data-a11y-layout="split"
+          className="grid items-center gap-6 rounded-[2rem] bg-tiaki-green/10 p-6 sm:grid-cols-[180px_minmax(0,1fr)] sm:p-8 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10"
+        >
+          {/* Illustration */}
+          <div
+            data-a11y-decorative-media
+            className="relative h-40 overflow-hidden rounded-2xl sm:h-44"
+          >
+            <Image
+              data-a11y-grayscale-image
+              data-a11y-decorative-image
+              src="/images/pictos/picto-1.png"
+              alt=""
+              fill
+              sizes="(min-width: 1024px) 220px, (min-width: 640px) 180px, 100vw"
+              className="object-cover"
+            />
+          </div>
+
+          {/* Content */}
+          <div className="min-w-0">
+            <h2 className="font-heading text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
               {why.title}
             </h2>
 
-            <p className="mt-5 max-w-5xl text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">
+            <p className="mt-3 text-base leading-7 text-muted-foreground">
               {why.description}
             </p>
-          </div>
 
-          {/* Grid */}
-          <div className="grid gap-3 p-4 sm:p-5 md:grid-cols-2 lg:p-8">
-            {why.items.map((item) => (
-              <article
-                key={item.title}
-                className="flex min-h-[200px] flex-col justify-between rounded-[1.5rem] border border-tiaki-green-foreground/15 bg-tiaki-green/20 p-6 text-foreground sm:min-h-[200px] sm:p-7 lg:p-8"
+            <p className="mt-2 text-base leading-7 text-foreground">
+              {why.note}
+            </p>
+
+            <div className="mt-5 flex sm:justify-end">
+              <Link
+                data-a11y-text-link
+                href={getLocalizedPath("caregiver", locale)}
+                className="inline-flex items-center gap-2 font-heading text-sm font-semibold text-foreground underline-offset-4 hover:underline"
               >
-                <div className="mt-8">
-                  <h3 className="font-heading text-2xl font-bold tracking-[-0.025em] sm:text-2xl">
-                    {item.title}
-                  </h3>
-
-                  <p className="mt-3 max-w-xl leading-7 text-muted-foreground">
-                    {item.description}
-                  </p>
-                </div>
-              </article>
-            ))}
-
-            {/* About CTA */}
-            <Link
-              data-a11y-focus-inset
-              data-a11y-layout="overlay"
-              href={getLocalizedPath("about", locale)}
-              className="group relative min-h-[250px] overflow-hidden rounded-[1.5rem] focus-visible:ring-2 focus-visible:ring-tiaki-green-foreground focus-visible:ring-offset-2 focus-visible:ring-offset-tiaki-green focus-visible:outline-none sm:min-h-[350px] md:col-span-2"
-            >
-              <Image
-                data-a11y-grayscale-image
-                data-a11y-decorative-image
-                src="/images/photos/daily-support.jpg"
-                alt=""
-                fill
-                sizes="(min-width: 768px) 50vw, 100vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-[1.025]"
-              />
-
-              <div className="absolute inset-0 bg-black/35 transition-colors group-hover:bg-black/45" />
-
-              <div className="relative z-10 flex min-h-[250px] items-end justify-between gap-6 p-6 text-white sm:min-h-[350px] sm:p-7 lg:p-8">
-                <span className="max-w-md font-heading text-3xl font-semibold tracking-[-0.025em]">
-                  {why.aboutCta}
-                </span>
-
-                <span
-                  aria-hidden="true"
-                  className="flex size-11 shrink-0 items-center justify-center rounded-full bg-white text-black transition-transform duration-200 group-hover:translate-x-1"
-                >
-                  <ArrowRight className="size-5" />
-                </span>
-              </div>
-            </Link>
+                {why.aboutCta}
+                <ArrowRight aria-hidden="true" className="size-4" />
+              </Link>
+            </div>
           </div>
         </div>
       </Container>

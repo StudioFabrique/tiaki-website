@@ -10,6 +10,8 @@ import {
   type SiteLocale,
 } from "@/lib/i18n/config"
 
+import { understandingNavigation } from "@/lib/i18n/understanding-navigation"
+
 import { getSocialLinks } from "@/lib/content/social-links"
 
 type FooterProps = {
@@ -19,7 +21,9 @@ type FooterProps = {
 
 const navigationRoutes = [
   "home",
-  "resources",
+  "rights",
+  "health",
+  "faq",
   "contact",
 ] as const satisfies readonly RouteKey[]
 
@@ -169,14 +173,17 @@ export function Footer({ locale, currentRoute }: FooterProps) {
                   {content.projectLinks.platform}
                 </Link>
 
-                <Link
-                  data-a11y-text-link
-                  href={getLocalizedPath("about", locale)}
-                  data-a11y-dark-secondary
-                  className="font-heading text-base font-medium text-white/75 transition-colors hover:text-white"
-                >
-                  {content.projectLinks.about}
-                </Link>
+                {understandingNavigation[locale].items.map((item) => (
+                  <Link
+                    key={item.route}
+                    data-a11y-text-link
+                    href={getLocalizedPath(item.route, locale)}
+                    data-a11y-dark-secondary
+                    className="font-heading text-base font-medium text-white/75 transition-colors hover:text-white"
+                  >
+                    {item.title}
+                  </Link>
+                ))}
 
                 {/* <Link
                 data-a11y-text-link

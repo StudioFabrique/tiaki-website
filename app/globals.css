@@ -636,3 +636,23 @@ html[data-a11y-high-contrast]
   background-color: var(--background);
   border-color: var(--foreground);
 }
+
+@keyframes partner-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Partners accordion — accessibility */
+
+html[data-a11y-reduce-motion] [data-a11y-partners-accordion],
+html[data-a11y-reduce-motion] [data-a11y-partners-accordion] * {
+  animation: none !important;
+  transition: none !important;
+}

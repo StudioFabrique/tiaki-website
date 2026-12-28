@@ -1,0 +1,177 @@
+[
+  {
+    "id": "estia",
+    "name": "École supérieure des technologies industrielles avancées",
+    "shortName": "ESTIA",
+    "logo": "/images/logos/partners/estia.svg",
+    "backgroundImage": "/images/photos/partners/estia-card.webp",
+    "country": "france",
+    "regionId": "nouvelle-aquitaine",
+    "role": "lead",
+    "description": "ESTIA es una escuela de ingeniería que combina formación, investigación e innovación tecnológica. Sus equipos multidisciplinares reúnen competencias en ergonomía, inteligencia artificial y diseño de soluciones digitales.",
+    "contribution": "Como entidad coordinadora de T-IA-KI, ESTIA garantiza la coordinación general del proyecto y de sus actividades. Lidera el proceso de diseño centrado en las personas usuarias, la identificación de las necesidades de las personas cuidadoras y el desarrollo de soluciones innovadoras basadas, entre otras tecnologías, en la inteligencia artificial.",
+    "expertiseAreas": [
+      "Investigación e innovación",
+      "Inteligencia artificial",
+      "Ergonomía y diseño centrado en el usuario",
+      "Ingeniería de sistemas digitales",
+      "Coordinación de proyectos europeos"
+    ],
+    "websiteUrl": "https://www.estia.fr/"
+  },
+  {
+    "id": "tsf64",
+    "name": "Twinkle Star for 64",
+    "shortName": "TSF64",
+    "logo": "/images/logos/partners/tsf64.svg",
+    "backgroundImage": "/images/photos/partners/tsf64-card.webp",
+    "country": "france",
+    "regionId": "nouvelle-aquitaine",
+    "role": "partner",
+    "description": "Twinkle Star for 64 es una asociación de personas cuidadoras comprometida con la identificación y la atención de las dificultades que encuentran las familias que acompañan a personas con discapacidad o en situación de dependencia.",
+    "contribution": "Como entidad impulsora del proyecto T-IA-KI, la asociación aporta su conocimiento de las necesidades de las personas cuidadoras y contribuye a que estas se tengan en cuenta durante todo el desarrollo de la plataforma. También participa en la divulgación científica y en la preparación de la continuidad de la plataforma más allá del proyecto.",
+    "expertiseAreas": [
+      "Apoyo a las personas cuidadoras",
+      "Conocimiento de las necesidades de las familias",
+      "Divulgación científica",
+      "Dinamización de redes asociativas",
+      "Sostenibilidad de las soluciones"
+    ],
+    "websiteUrl": "https://twinklestar64.org/"
+  },
+  {
+    "id": "navarrabiomed",
+    "name": "Navarrabiomed – Fundación Miguel Servet",
+    "shortName": "Navarrabiomed",
+    "logo": "/images/logos/partners/navarrabiomed.svg",
+    "backgroundImage": "/images/photos/partners/nbm-card.webp",
+    "country": "spain",
+    "regionId": "navarre",
+    "role": "partner",
+    "description": "Navarrabiomed es un centro de investigación biomédica situado en Navarra. Sus equipos de investigación contribuyen, entre otros ámbitos, al desarrollo de programas de actividad física personalizada, adaptados a las necesidades de personas con diferentes patologías.",
+    "contribution": "Navarrabiomed aporta su experiencia científica al diseño de programas de ejercicio individualizados y adaptados a las personas atendidas. El centro también coordina las actividades de comunicación del proyecto y participa en la difusión de conocimientos y buenas prácticas entre las personas cuidadoras y los profesionales.",
+    "expertiseAreas": [
+      "Investigación biomédica",
+      "Actividad física adaptada",
+      "Programas de ejercicio personalizado",
+      "Ciencias de la salud",
+      "Comunicación científica"
+    ],
+    "websiteUrl": "https://www.navarrabiomed.es/es"
+  },
+  {
+    "id": "rey-ardid",
+    "name": "Fundación Ramón Rey Ardid",
+    "shortName": "Rey Ardid",
+    "logo": "/images/logos/partners/rey-ardid.svg",
+    "backgroundImage": "/images/photos/partners/reyardid-card.webp",
+    "country": "spain",
+    "regionId": "aragon",
+    "role": "partner",
+    "description": "La Fundación Ramón Rey Ardid es una fundación española que trabaja en los ámbitos de la atención social y sociosanitaria. Cuenta con experiencia en la atención a personas mayores, especialmente a través de centros especializados, centros de día y servicios de atención domiciliaria.",
+    "contribution": "La fundación coordina las actividades relacionadas con el desarrollo de contenidos prácticos del proyecto. Aporta especialmente sus conocimientos sobre intervenciones no farmacológicas dirigidas a personas con enfermedad de Alzheimer u otras formas de demencia, y contribuye a la movilización de las personas cuidadoras y los profesionales.",
+    "expertiseAreas": [
+      "Atención a personas mayores",
+      "Enfermedad de Alzheimer y demencias",
+      "Intervenciones no farmacológicas",
+      "Atención sociosanitaria",
+      "Desarrollo de contenidos prácticos"
+    ],
+    "websiteUrl": "https://www.reyardid.org/"
+  },
+  {
+    "id": "step",
+    "name": "STEP",
+    "logo": "/images/logos/partners/step.svg",
+    "backgroundImage": "/images/photos/partners/step-card.webp",
+    "country": "france",
+    "regionId": "nouvelle-aquitaine",
+    "role": "partner",
+    "description": "STEP es una empresa de la economía social y solidaria especializada en servicios digitales, formación y desarrollo de soluciones informáticas. Su estudio de desarrollo participa en la realización de proyectos digitales que responden a necesidades sociales y organizativas.",
+    "contribution": "STEP se encarga del desarrollo de software de la plataforma digital T-IA-KI. En colaboración con los equipos de investigación, los especialistas en ergonomía y las demás entidades del consorcio, su estudio de desarrollo contribuye a transformar las necesidades identificadas entre las personas cuidadoras en funcionalidades digitales accesibles y adaptadas a sus usos.",
+    "expertiseAreas": [
+      "Ingeniería de software",
+      "Desarrollo web",
+      "Diseño de aplicaciones digitales",
+      "Formación en tecnologías digitales",
+      "Economía social y solidaria"
+    ],
+    "websiteUrl": "https://step.eco/"
+  },
+  {
+    "id": "pep64",
+    "name": "PEP 64",
+    "logo": "/images/logos/partners/pep64.svg",
+    "backgroundImage": "/images/photos/partners/pep-card.webp",
+    "country": "france",
+    "regionId": "nouvelle-aquitaine",
+    "role": "partner",
+    "description": "PEP 64 cuenta con experiencia en el acompañamiento de jóvenes con pluridiscapacidad, especialmente a través de equipos multidisciplinares que reúnen diferentes competencias educativas y sociosanitarias.",
+    "contribution": "PEP 64 participa en la identificación de necesidades, la experimentación y la evaluación de la plataforma T-IA-KI. También contribuye a la creación de contenidos destinados al acompañamiento de menores con discapacidad y a la transferencia de técnicas de rehabilitación entre profesionales y personas cuidadoras.",
+    "expertiseAreas": [
+      "Atención a personas con pluridiscapacidad",
+      "Acompañamiento educativo y sociosanitario",
+      "Rehabilitación",
+      "Formación de personas cuidadoras",
+      "Evaluación de herramientas en contextos reales"
+    ],
+    "websiteUrl": "https://www.pep64.org/"
+  },
+  {
+    "id": "mnd",
+    "name": "MND Occitanie",
+    "logo": "/images/logos/partners/mnd.svg",
+    "backgroundImage": "/images/photos/partners/mnd-card.webp",
+    "country": "france",
+    "regionId": "occitanie",
+    "role": "partner",
+    "description": "MND Occitanie es una entidad asociativa de ámbito regional que favorece la coordinación de los agentes que intervienen en el ámbito de las enfermedades neurodegenerativas. Sus actividades se centran especialmente en el apoyo, la información, la sensibilización y el acompañamiento de las personas cuidadoras.",
+    "contribution": "MND Occitanie contribuye a la movilización y dinamización de comunidades de personas cuidadoras y profesionales para implicarlos en el diseño de los contenidos y funcionalidades de T-IA-KI. También lidera las actividades de difusión e integración de los resultados del proyecto en las redes institucionales y profesionales.",
+    "expertiseAreas": [
+      "Enfermedades neurodegenerativas",
+      "Apoyo a las personas cuidadoras",
+      "Coordinación de agentes territoriales",
+      "Dinamización de comunidades",
+      "Difusión de buenas prácticas"
+    ],
+    "websiteUrl": "https://www.mnd-occitanie.fr/"
+  },
+  {
+    "id": "oroi",
+    "name": "Oroi",
+    "logo": "/images/logos/partners/oroi.svg",
+    "backgroundImage": "/images/photos/partners/oroi-card.webp",
+    "country": "spain",
+    "regionId": "basque-country",
+    "role": "partner",
+    "description": "Oroi desarrolla contenidos especializados y soluciones orientadas al bienestar y a la estimulación física y cognitiva de las personas. Sus actividades también tienen como objetivo proporcionar herramientas adaptadas a los profesionales de la atención y el acompañamiento.",
+    "contribution": "Oroi contribuye a la creación de contenidos especializados adaptados a los objetivos de T-IA-KI. Su experiencia permite enriquecer los recursos digitales destinados a las personas cuidadoras y a los profesionales, teniendo en cuenta las necesidades físicas y cognitivas de las personas atendidas.",
+    "expertiseAreas": [
+      "Estimulación cognitiva",
+      "Estimulación física",
+      "Creación de contenidos especializados",
+      "Soluciones digitales de acompañamiento",
+      "Bienestar de las personas atendidas"
+    ],
+    "websiteUrl": "https://oroi.info/"
+  },
+  {
+    "id": "sifu",
+    "name": "SIFU",
+    "logo": "/images/logos/partners/sifu.svg",
+    "backgroundImage": "/images/photos/partners/sifu-card.webp",
+    "country": "spain",
+    "regionId": "catalonia",
+    "role": "partner",
+    "description": "SIFU cuenta con experiencia en los ámbitos de la discapacidad, la inclusión y la atención a personas mayores o en situación de dependencia. Sus actividades implican, entre otros, a profesionales de la atención domiciliaria y a redes especializadas.",
+    "contribution": "SIFU aporta al proyecto su experiencia práctica con profesionales de la atención y el acompañamiento. Participa en la movilización de grupos de profesionales, la identificación de necesidades, el diseño de las funcionalidades de la plataforma y las actividades de sensibilización y difusión.",
+    "expertiseAreas": [
+      "Discapacidad e inclusión",
+      "Atención domiciliaria",
+      "Movilización de profesionales",
+      "Identificación de necesidades",
+      "Sensibilización"
+    ],
+    "websiteUrl": "https://www.gruposifu.com/"
+  }
+]

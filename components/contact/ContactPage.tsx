@@ -1,24 +1,17 @@
 import type { SiteLocale } from "@/lib/i18n/config"
 
 import { getContactPage } from "@/lib/contact/getContactPage"
-import { getFaqs } from "@/lib/contact/getFaqs"
 
 import { Container } from "@/components/layout/Container"
 import { ContactHero } from "@/components/contact/ContactHero"
 import { ContactForm } from "@/components/contact/ContactForm"
-import { ContactFAQ } from "@/components/contact/ContactFAQ"
-import { ContactResources } from "@/components/contact/ContactResources"
-import { ContactParticipation } from "@/components/contact/ContactParticipation"
 
 type ContactPageProps = {
   locale: SiteLocale
 }
 
 export async function ContactPage({ locale }: ContactPageProps) {
-  const [content, questions] = await Promise.all([
-    getContactPage(locale),
-    getFaqs(locale),
-  ])
+  const content = await getContactPage(locale)
 
   return (
     <>
@@ -26,30 +19,19 @@ export async function ContactPage({ locale }: ContactPageProps) {
         title={content.hero.title}
         description={content.hero.description}
       />
-      <ContactFAQ
-      
-        content={content.faqSection}
-        questions={questions}
-      />
 
       <section className="pb-16 sm:pb-24">
         <Container>
-          <div className="grid items-stretch gap-6 lg:grid-cols-3">
-            {/* Colonne gauche : FAQ + formulaire */}
-            <div className="min-w-0 rounded-2xl border border-border bg-background p-5 sm:p-8 lg:col-span-2">
-              {/* Formulaire */}
-              <section aria-labelledby="contact-form-title">
-                <ContactForm locale={locale} content={content.contactForm} />
-              </section>
-            </div>
-
-            {/* Colonne droite : informations utiles */}
-            <ContactResources content={content.resources} />
+          <div className="mx-auto w-full max-w-3xl rounded-2xl border border-border bg-background p-5 sm:p-8">
+            <section aria-labelledby="contact-form-title">
+              <ContactForm
+                locale={locale}
+                content={content.contactForm}
+              />
+            </section>
           </div>
         </Container>
       </section>
-
-      <ContactParticipation content={content.participation} />
     </>
   )
 }

@@ -1,0 +1,401 @@
+{
+  "hero": {
+    "title": "Comprender los cuidados, construir soluciones juntos.",
+    "description": "Ante el envejecimiento de la población, las enfermedades crónicas, la discapacidad y la pérdida de autonomía, las personas cuidadoras desempeñan un papel esencial en nuestra sociedad. Sin embargo, el acceso a la información, los recursos y los servicios de apoyo sigue siendo complejo. T-IA-KI nace con la voluntad de responder mejor a estas necesidades mediante el intercambio de conocimientos, la innovación digital y la cooperación entre Francia y España.",
+    "ctaLabel": "Descubrir la plataforma"
+  },
+  "definition": {
+    "title": "¿Qué es una persona cuidadora?",
+    "description": "Una persona cuidadora es aquella que presta apoyo regular y no profesional a una persona cercana en situación de discapacidad, enfermedad o pérdida de autonomía. Puede ser un familiar, su pareja, una amistad o una persona de su entorno.",
+    "caregiver": {
+      "title": "La persona cuidadora",
+      "description": "Acompaña a una persona cercana en su vida cotidiana, fuera del ámbito de una actividad profesional."
+    },
+    "professional": {
+      "title": "El profesional",
+      "description": "Interviene en el acompañamiento de la persona en el marco de su actividad profesional y de sus competencias."
+    },
+    "activitiesTitle": "Múltiples formas de apoyo",
+    "activities": {
+      "emotionalSupport": {
+        "title": "Apoyo emocional",
+        "description": "Escuchar, tranquilizar y ofrecer compañía en el día a día."
+      },
+      "organization": {
+        "title": "Organización",
+        "description": "Planificar citas, actividades e intervenciones."
+      },
+      "administrativeSupport": {
+        "title": "Trámites administrativos",
+        "description": "Ayudar a conocer los derechos y realizar los trámites."
+      },
+      "dailySupport": {
+        "title": "Vida cotidiana",
+        "description": "Apoyar en las comidas, los desplazamientos y las tareas domésticas."
+      },
+      "accompaniment": {
+        "title": "Acompañamiento",
+        "description": "Acompañar a la persona a consultas y actividades sociales."
+      },
+      "coordination": {
+        "title": "Coordinación",
+        "description": "Facilitar la comunicación entre los distintos profesionales y agentes implicados."
+      }
+    },
+    "glossary": {
+      "title": "Los términos de los cuidados",
+      "description": "Para comprender mejor el papel de las distintas personas implicadas en los cuidados, consulta las definiciones de estos términos en nuestro glosario."
+    },
+    "glossaryLinkLabel": "Descubrir los términos relacionados con los cuidados en nuestro glosario"
+  },
+  "profiles": {
+  "title": "Diversidad de perfiles y situaciones",
+  "description": "No existe un único perfil de persona cuidadora. Cada situación de cuidado es diferente y depende, entre otros factores, de la edad, del vínculo con la persona acompañada, de sus necesidades y de su contexto de vida.",
+  "items": {
+    "partners": {
+      "title": "Las parejas",
+      "description": "Acompañar a la pareja ante una enfermedad, discapacidad o pérdida de autonomía, procurando mantener el equilibrio de la vida cotidiana."
+    },
+    "parents": {
+      "title": "Las madres y los padres",
+      "description": "Acompañar a un hijo o una hija con discapacidad o enfermedad, atendiendo sus necesidades específicas, en ocasiones a lo largo de toda su vida."
+    },
+    "adultChildren": {
+      "title": "Los hijos e hijas adultos",
+      "description": "Apoyar a un padre o una madre que envejece o pierde autonomía, conciliando la vida familiar, personal y profesional."
+    },
+    "youngCaregivers": {
+      "title": "Las personas cuidadoras jóvenes",
+      "description": "Prestar apoyo regular a una persona cercana desde la infancia o la adolescencia, al mismo tiempo que se continúa con la escolarización, los estudios o la vida social."
+    }
+  },
+  "demographics": {
+  "title": "Los cuidados en Francia y España",
+  "description": "Realidades demográficas que reflejan la importancia de los cuidados en ambos países.",
+  "womenLabel": "Mujeres",
+  "menLabel": "Hombres",
+  "countries": {
+    "france": {
+  "title": "Francia",
+  "totalLabel": "Personas cuidadoras en Francia metropolitana",
+  "genderTitle": "Distribución por sexo",
+  "genderDescription": "Distribución dentro de la población de personas cuidadoras.",
+  "ageLabel": "Personas cuidadoras jóvenes de 5 a 24 años",
+  "sourceLabel": "DREES — Encuesta Autonomie-Ménages 2022, publicación de diciembre de 2025."
+},
+    "spain": {
+      "title": "España",
+      "totalLabel": "De las personas de 15 años o más prestan cuidados no remunerados al menos una vez por semana.",
+      "genderTitle": "Tasa de cuidados por sexo",
+      "genderDescription": "Porcentaje dentro de cada sexo, a partir de los 15 años.",
+      "ageLabel": "Grupo de edad con mayor frecuencia de cuidados",
+      "sourceLabel": "INE y Ministerio de Sanidad — ESdE 2023, publicación de 2025."
+    }
+  },
+  "methodologyNote": "El alcance y las metodologías de las encuestas nacionales son diferentes. Los indicadores no son directamente comparables."
+},
+  "note": "Los cuidados no se limitan al ámbito familiar. Una amistad, un vecino u otra persona del entorno cercano también puede desempeñar el papel de persona cuidadora."
+},
+"keyFigures": {
+  "title": "Los cuidados en cifras",
+  "description": "Tanto en Francia como en España, millones de personas acompañan regularmente a personas cercanas en situación de fragilidad, discapacidad o pérdida de autonomía.",
+  "countries": {
+    "france": {
+      "title": "Francia",
+      "value": 9348000,
+      "year": 2021,
+      "label": "de personas cuidadoras",
+      "description": "Personas de 5 años o más que prestan ayuda regularmente a una persona cercana en situación de discapacidad o pérdida de autonomía.",
+      "sourceName": "DREES — VQS 2021",
+      "sourceUrl": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255.pdf"
+    },
+    "spain": {
+      "title": "España",
+      "value": 4404300,
+      "year": 2023,
+      "label": "de personas cuidadoras",
+      "description": "Personas de 15 años o más que prestan cuidados no profesionales al menos una vez por semana a personas mayores o con enfermedades crónicas.",
+      "sourceName": "INE — ESdE 2023",
+      "sourceUrl": "https://www.msps.es/estadEstudios/estadisticas/encuestaSaludEspana/ESdE2023/ESdE2023_MOD3_ABS.pdf#page=1269"
+    }
+  },
+  "methodologyNote": "El ámbito, los años de referencia y las metodologías de las encuestas nacionales son diferentes. Estas cifras no son directamente comparables."
+},
+"challenges": {
+  "title": "Los retos cotidianos de las personas cuidadoras",
+  "description": "Acompañar a una persona cercana puede ser una experiencia enriquecedora, pero también una responsabilidad exigente. Según las circunstancias, los cuidados pueden repercutir en la salud y en la vida social, familiar y profesional.",
+  "items": {
+    "physicalFatigue": {
+      "title": "Cansancio físico",
+      "description": "Los esfuerzos físicos, los desplazamientos frecuentes, las interrupciones del sueño y la falta de descanso pueden afectar progresivamente a la salud de las personas cuidadoras."
+    },
+    "mentalLoad": {
+      "title": "Carga mental y emocional",
+      "description": "Anticipar las necesidades de la persona cuidada, organizar citas, tomar decisiones y gestionar imprevistos puede generar estrés, ansiedad y una sensación de agotamiento."
+    },
+    "socialIsolation": {
+      "title": "Aislamiento social",
+      "description": "El tiempo dedicado a los cuidados puede reducir las oportunidades de relacionarse con otras personas, disfrutar del ocio o participar en actividades sociales."
+    },
+    "workLifeBalance": {
+      "title": "Conciliación de la vida personal y laboral",
+      "description": "Compaginar el cuidado de una persona cercana con el trabajo, los estudios, la vida familiar y las propias necesidades puede resultar difícil."
+    },
+    "administrativeComplexity": {
+      "title": "Complejidad administrativa",
+      "description": "Identificar a los profesionales y organismos de referencia, conocer los propios derechos, encontrar información fiable y realizar los trámites necesarios puede requerir mucho tiempo y esfuerzo."
+    },
+    "lackOfSupport": {
+      "title": "Falta de apoyo y relevo",
+      "description": "La falta de servicios de apoyo adecuados o fácilmente accesibles puede dificultar el reparto de responsabilidades y la posibilidad de disponer de tiempo para uno mismo."
+    }
+  },
+  "respite": {
+    "title": "Dedicar tiempo a uno mismo: la importancia del respiro",
+    "description": "Confiar temporalmente el cuidado de una persona cercana a alguien de confianza o a un servicio adecuado permite descansar, cuidar la propia salud y mantener las actividades personales. El respiro contribuye a conservar un equilibrio sostenible entre los cuidados y las demás dimensiones de la vida."
+  },
+  "note": "Las dificultades no son iguales para todas las personas cuidadoras. Varían según las necesidades de la persona cuidada, la duración y la intensidad de los cuidados, así como los recursos y apoyos disponibles."
+},
+"needs": {
+  "title": "¿Qué apoyos necesitan las personas cuidadoras?",
+  "description": "Acompañar a una persona cercana no debería significar asumir todas las responsabilidades en solitario. El acceso a recursos adecuados, conocimientos y servicios de apoyo puede facilitar el día a día de las personas cuidadoras y contribuir a preservar su calidad de vida.",
+  "items": {
+    "information": {
+      "title": "Acceder a información fiable",
+      "description": "Encontrar fácilmente información comprensible, actualizada y adaptada a cada situación, especialmente sobre enfermedades, discapacidad y recursos de apoyo disponibles."
+    },
+    "rights": {
+      "title": "Conocer sus derechos y las ayudas disponibles",
+      "description": "Identificar los servicios de apoyo, las ayudas económicas y sociales, los organismos de referencia y los trámites necesarios."
+    },
+    "emotionalSupport": {
+      "title": "Recibir apoyo psicológico y emocional",
+      "description": "Disponer de espacios de escucha, intercambio y diálogo para expresar preocupaciones, compartir experiencias y reducir el aislamiento."
+    },
+    "training": {
+      "title": "Formarse y desarrollar competencias",
+      "description": "Comprender mejor las necesidades de la persona cuidada, adquirir conocimientos y aprender habilidades prácticas para su cuidado cotidiano."
+    },
+    "coordination": {
+      "title": "Facilitar la coordinación de los cuidados",
+      "description": "Organizar mejor las citas, compartir responsabilidades y facilitar la comunicación entre familiares, profesionales y otros agentes implicados en los cuidados."
+    },
+    "respite": {
+      "title": "Acceder a servicios de respiro",
+      "description": "Identificar soluciones de relevo adaptadas a cada situación para disponer de tiempo para la propia salud y la vida personal, familiar y profesional."
+    }
+  },
+  "projectApproach": {
+    "title": "Un enfoque centrado en las personas cuidadoras",
+    "description": "Estas necesidades están en el centro del proyecto T-IA-KI. Mediante la colaboración entre entidades francesas y españolas, el proyecto aspira a desarrollar recursos y herramientas digitales adaptados a la realidad cotidiana de las personas cuidadoras."
+  }
+},
+"recognition": {
+  "title": "Los cuidados: dos países, diferentes enfoques",
+  "description": "Tanto en Francia como en España, el papel de las personas cuidadoras cuenta con reconocimiento institucional. Sin embargo, cada país dispone de su propia terminología, su marco jurídico y sus modalidades de apoyo.",
+  "countries": {
+    "france": {
+      "title": "Francia",
+      "terminology": {
+        "title": "Terminología",
+        "terms": [
+          "Aidant(e)",
+          "Proche aidant",
+          "Aidant familial"
+        ]
+      },
+      "definition": {
+        "title": "¿Cómo se definen los cuidados?",
+        "description": "El término francés « proche aidant » de una persona mayor se refiere a una persona de su familia o entorno que le presta ayuda no profesional de manera regular en las actividades cotidianas. El concepto de « aidant familial » tiene una definición específica en el ámbito de la compensación de la discapacidad."
+      },
+      "recognition": {
+        "title": "Reconocimiento institucional",
+        "description": "El marco francés distingue diferentes situaciones de cuidado, especialmente en función de la edad, la discapacidad y la pérdida de autonomía de la persona cuidada. Los derechos y las medidas de apoyo dependen de las circunstancias de la persona cuidadora y de la persona cuidada."
+      },
+      "legalFramework": {
+        "title": "Marco jurídico",
+        "references": [
+          {
+            "title": "Code de l’action sociale et des familles — Article L. 113-1-3",
+            "description": "Definición de la figura del « proche aidant » de una persona mayor.",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031716507"
+          },
+          {
+            "title": "Code de l’action sociale et des familles — Article R. 245-7",
+            "description": "Definición del « aidant familial » en el marco de la prestación de compensación de la discapacidad.",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018782122"
+          }
+        ]
+      }
+    },
+    "spain": {
+      "title": "España",
+      "terminology": {
+        "title": "Terminología",
+        "terms": [
+          "Persona cuidadora",
+          "Cuidador/a no profesional",
+          "Cuidados en el entorno familiar",
+          "Persona cuidadora principal"
+        ]
+      },
+      "definition": {
+        "title": "¿Cómo se definen los cuidados?",
+        "description": "Los cuidados no profesionales comprenden el apoyo que recibe en su hogar una persona en situación de dependencia por parte de familiares o personas de su entorno, al margen de los servicios profesionales de atención."
+      },
+      "recognition": {
+        "title": "Reconocimiento institucional",
+        "description": "El Sistema para la Autonomía y Atención a la Dependencia (SAAD) regula los servicios y prestaciones vinculados a la dependencia. La reforma de 2026 refuerza el reconocimiento de las personas cuidadoras no profesionales y de las personas cuidadoras principales identificadas en el Plan Individual de Atención (PIA)."
+      },
+      "legalFramework": {
+        "title": "Marco jurídico",
+        "references": [
+          {
+            "title": "Ley 39/2006, de 14 de diciembre",
+            "description": "Ley de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.",
+            "url": "https://www.boe.es/eli/es/l/2006/12/14/39/con"
+          },
+          {
+            "title": "Ley 4/2026, de 1 de octubre",
+            "description": "Reforma que refuerza, entre otros aspectos, el reconocimiento y los derechos de las personas cuidadoras no profesionales.",
+            "url": "https://www.boe.es/eli/es/l/2026/10/01/4/con"
+          }
+        ]
+      }
+    }
+  },
+  "sourceLinkLabel": "Consultar el texto oficial",
+  "note": "Los conceptos y las medidas de apoyo presentados no son jurídicamente equivalentes en ambos países. Los derechos y las condiciones de acceso a las ayudas dependen de cada situación y de la normativa aplicable."
+},
+"supportSchemes": {
+  "title": "Recursos y servicios de apoyo a las personas cuidadoras",
+  "description": "Tanto en Francia como en España existen diferentes medidas para apoyar a las personas cuidadoras y a las personas cuidadas. Las ayudas, los servicios y sus condiciones de acceso varían según el territorio y las circunstancias individuales.",
+  "countryLabels": {
+    "france": "Francia",
+    "spain": "España"
+  },
+  "categories": {
+    "financialSupport": {
+      "title": "Ayudas económicas y prestaciones",
+      "france": [
+        {
+          "title": "Allocation personnalisée d’autonomie (APA)",
+          "description": "Una ayuda destinada a las personas mayores con pérdida de autonomía que permite financiar servicios de apoyo y, bajo determinadas condiciones, la ayuda prestada por una persona cercana."
+        },
+        {
+          "title": "Prestation de compensation du handicap (PCH)",
+          "description": "Una prestación destinada a compensar las consecuencias de la discapacidad, que puede financiar la asistencia personal o la compensación económica de una persona cuidadora familiar."
+        },
+        {
+          "title": "Allocation journalière du proche aidant (AJPA)",
+          "description": "Una prestación que permite, bajo determinadas condiciones, compensar parcialmente la pérdida de ingresos derivada de la reducción o interrupción de la actividad profesional para cuidar a una persona cercana."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Prestación económica para cuidados en el entorno familiar (PECEF)",
+          "description": "Una prestación económica destinada a la persona en situación de dependencia que recibe cuidados no profesionales en su entorno familiar."
+        },
+        {
+          "title": "Prestaciones económicas del SAAD",
+          "description": "Prestaciones que pueden contribuir a financiar servicios de atención o asistencia personal, según las necesidades y los derechos reconocidos a la persona cuidada."
+        }
+      ]
+    },
+    "workLifeBalance": {
+      "title": "Conciliación de la vida laboral y los cuidados",
+      "france": [
+        {
+          "title": "Congé de proche aidant",
+          "description": "Una medida que permite interrumpir temporalmente la actividad profesional para cuidar a una persona cercana en situación de discapacidad o pérdida de autonomía, bajo determinadas condiciones."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Permisos laborales",
+          "description": "Permisos previstos por la legislación laboral para atender determinadas situaciones de enfermedad grave, hospitalización o necesidades familiares urgentes."
+        },
+        {
+          "title": "Adaptación y reducción de jornada",
+          "description": "Posibilidades de adaptar o reducir la jornada laboral para facilitar la conciliación de las responsabilidades familiares y profesionales."
+        }
+      ]
+    },
+    "respite": {
+      "title": "Servicios de respiro",
+      "france": [
+        {
+          "title": "Plateformes d’accompagnement et de répit",
+          "description": "Estructuras que ofrecen soluciones de relevo, asesoramiento, actividades y apoyo a las personas cuidadoras."
+        },
+        {
+          "title": "Centros de día y alojamiento temporal",
+          "description": "Servicios que permiten ofrecer temporalmente una atención adaptada a la persona cuidada y facilitar tiempo de descanso a la persona cuidadora."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Centros de día",
+          "description": "Centros que ofrecen actividades y atención adaptada durante el día a las personas en situación de dependencia."
+        },
+        {
+          "title": "Servicios de respiro familiar",
+          "description": "Soluciones de relevo que permiten a las personas cuidadoras disponer de períodos de descanso, según los servicios disponibles en su territorio."
+        }
+      ]
+    },
+    "training": {
+      "title": "Formación y acompañamiento",
+      "france": [
+        {
+          "title": "Formación para personas cuidadoras",
+          "description": "Talleres y programas para comprender mejor las enfermedades, la discapacidad y las habilidades prácticas necesarias para los cuidados cotidianos."
+        },
+        {
+          "title": "Grupos de apoyo",
+          "description": "Espacios de escucha e intercambio de experiencias ofrecidos, entre otras entidades, por asociaciones y servicios de acompañamiento."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Formación de personas cuidadoras",
+          "description": "Programas destinados a desarrollar los conocimientos y las competencias de las personas cuidadoras no profesionales, cuidando también de su propia salud."
+        },
+        {
+          "title": "Programas de apoyo",
+          "description": "Iniciativas de acompañamiento, escucha y apoyo ofrecidas por diferentes organismos públicos y entidades asociativas."
+        }
+      ]
+    },
+    "information": {
+      "title": "Información y orientación",
+      "france": [
+        {
+          "title": "Puntos de información locales y CLIC",
+          "description": "Servicios de proximidad que proporcionan información sobre derechos, ayudas y recursos de atención a las personas mayores."
+        },
+        {
+          "title": "MDPH y CCAS",
+          "description": "Organismos que pueden informar y orientar a las personas cuidadas y cuidadoras en los trámites relacionados con la discapacidad y la atención social."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Servicios sociales",
+          "description": "Servicios de proximidad que desarrollan funciones de información, orientación y acompañamiento."
+        },
+        {
+          "title": "Comunidades autónomas",
+          "description": "Administraciones regionales competentes para el reconocimiento de la situación de dependencia y la gestión de los servicios y prestaciones correspondientes."
+        }
+      ]
+    }
+  },
+  "resources": {
+    "title": "Encontrar recursos adaptados a tu situación",
+    "description": "Descubre información, entidades y recursos útiles para conocer mejor las soluciones de apoyo disponibles en Francia y España."
+  },
+  "resourcesLinkLabel": "Descubrir los recursos",
+  "note": "Esta presentación no es exhaustiva. Las condiciones de acceso, las modalidades de financiación y la disponibilidad de los servicios varían según las circunstancias individuales, el territorio y la normativa aplicable."
+}
+}

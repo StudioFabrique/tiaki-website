@@ -1,25 +1,27 @@
 // SEO
 import type { Metadata } from "next"
-import {
-  getPageSeo,
-  isIndexablePage,
-} from "@/lib/seo/pages";
+import { getPageSeo, isIndexablePage } from "@/lib/seo/pages"
 import { getSeoAlternates } from "@/lib/seo/metadata"
+import {
+  isSiteLocale,
+  getRouteKeyFromSlug,
+  getLocalizedPath,
+} from "@/lib/i18n/config"
 
 // PAGES
-import { notFound } from "next/navigation"
+import { notFound, permanentRedirect } from "next/navigation"
 import { ComingSoonPage } from "@/components/layout/ComingSoonPage"
 import { ResourcesPage } from "@/components/resources/ResourcesPage"
 import { GlossaryPage } from "@/components/glossary/GlossaryPage"
 import { LegalNoticePage } from "@/components/legal/LegalNoticePage"
 import { TermsPage } from "@/components/legal/TermsPage"
 
+import { CaregiverPage } from "@/components/caregiver/CaregiverPage"
+import { UnderstandingPage } from "@/components/understanding/UnderstandingPage"
+import { CooperationPage } from "@/components/cooperation/CooperationPage"
+import { PartnersPage } from "@/components/partners/PartnersPage"
 import { ContactPage } from "@/components/contact/ContactPage"
-
-import {
-  getRouteKeyFromSlug,
-  isSiteLocale
-} from "@/lib/i18n/config"
+import { FaqPage } from "@/components/faq/FaqPage"
 
 type LocalizedPageProps = {
   params: Promise<{
@@ -48,21 +50,20 @@ export async function generateMetadata({
 
   if (!routeKey) notFound()
 
-const seo = getPageSeo(routeKey, locale);
+  const seo = getPageSeo(routeKey, locale)
 
-
-if (!seo || !isIndexablePage(routeKey, locale)) {
-  return {
-    ...(seo && {
-      title: seo.title,
-      description: seo.description,
-    }),
-    robots: {
-      index: false,
-      follow: true,
-    },
-  };
-}
+  if (!seo || !isIndexablePage(routeKey, locale)) {
+    return {
+      ...(seo && {
+        title: seo.title,
+        description: seo.description,
+      }),
+      robots: {
+        index: false,
+        follow: true,
+      },
+    }
+  }
 
   return {
     title: seo.title,
@@ -90,10 +91,19 @@ export default async function LocalizedPage({
     notFound()
   }
 
-  // Resources
-  if (routeKey === "resources") {
-    return <ResourcesPage locale={locale} country={country} />
-  }
+// Rights and administrative procedures
+if (routeKey === "rights") {
+  return <ResourcesPage locale={locale} country={country} />
+}
+
+// Redirect legacy resources URLs
+if (routeKey === "resources") {
+  const path = getLocalizedPath("rights", locale)
+
+  permanentRedirect(
+    country ? `${path}?country=${encodeURIComponent(country)}` : path
+  )
+}
 
   // Glossary
   if (routeKey === "glossary") {
@@ -110,10 +120,39 @@ export default async function LocalizedPage({
     return <LegalNoticePage locale={locale} />
   }
 
-    // Contact
+  // Understanding (About)
+  if (routeKey === "understanding") {
+    return <UnderstandingPage locale={locale} />
+  }
+
+  // About redirection
+  if (routeKey === "about") {
+    permanentRedirect(getLocalizedPath("understanding", locale))
+  }
+
+  // About. / Understanding -> Cooperation Page
+  if (routeKey === "cooperation") {
+    return <CooperationPage locale={locale} />
+  }
+
+  // Caregiver identification
+if (routeKey === "caregiver") {
+  return <CaregiverPage locale={locale} />
+}
+
+  // Partners
+  if (routeKey === "partners") {
+    return <PartnersPage locale={locale} />
+  }
+  // Contact
   if (routeKey === "contact") {
     return <ContactPage locale={locale} />
   }
+
+  // FAQ
+if (routeKey === "faq") {
+  return <FaqPage locale={locale} />
+}
 
   // Pages under development
   return <ComingSoonPage locale={locale} route={routeKey} />

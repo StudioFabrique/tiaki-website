@@ -1,0 +1,401 @@
+{
+  "hero": {
+    "title": "Comprendre l’aidance, construire des solutions ensemble.",
+    "description": "Face au vieillissement de la population, aux maladies chroniques, au handicap et à la perte d’autonomie, les aidant(e)s jouent un rôle essentiel dans notre société. Pourtant, l’accès à l’information, aux ressources et aux dispositifs d’accompagnement reste souvent complexe. T-IA-KI est né de la volonté de mieux répondre à ces besoins grâce au partage de connaissances, à l’innovation numérique et à la coopération entre la France et l’Espagne.",
+    "ctaLabel": "Découvrir la plateforme"
+  },
+  "definition": {
+    "title": "Qu’est-ce qu’un(e) aidant(e) ?",
+    "description": "Un(e) aidant(e) est une personne qui apporte régulièrement une aide non professionnelle à un proche en situation de handicap, de maladie ou de perte d’autonomie. Il peut s’agir d’un membre de la famille, d’un conjoint, d’un ami ou d’une personne de son entourage.",
+    "caregiver": {
+      "title": "L’aidant(e)",
+      "description": "Accompagne un proche dans sa vie quotidienne, en dehors du cadre d’une activité professionnelle."
+    },
+    "professional": {
+      "title": "Le professionnel",
+      "description": "Intervient auprès de la personne accompagnée dans le cadre de son activité professionnelle et de ses compétences."
+    },
+    "activitiesTitle": "Des formes d’aide multiples",
+    "activities": {
+      "emotionalSupport": {
+        "title": "Soutien moral",
+        "description": "Écouter, rassurer et apporter une présence au quotidien."
+      },
+      "organization": {
+        "title": "Organisation",
+        "description": "Planifier les rendez-vous, les activités et les interventions."
+      },
+      "administrativeSupport": {
+        "title": "Démarches administratives",
+        "description": "Aider à comprendre les droits et à réaliser les démarches."
+      },
+      "dailySupport": {
+        "title": "Vie quotidienne",
+        "description": "Accompagner les repas, les déplacements et les tâches domestiques."
+      },
+      "accompaniment": {
+        "title": "Accompagnement",
+        "description": "Accompagner un proche aux consultations et aux activités sociales."
+      },
+      "coordination": {
+        "title": "Coordination",
+        "description": "Faciliter les échanges entre les différents intervenants."
+      }
+    },
+    "glossary": {
+      "title": "Les mots de l’aidance",
+      "description": "Pour mieux comprendre les différents acteurs de l’accompagnement, retrouvez les définitions de ces termes dans notre glossaire."
+    },
+    "glossaryLinkLabel": "Découvrir les termes de l’aidance dans notre glossaire"
+  },
+  "profiles": {
+  "title": "Des profils et des situations multiples",
+  "description": "Il n’existe pas un seul profil d’aidant(e). Chaque situation d’aidance est différente et dépend notamment de l’âge, du lien avec la personne accompagnée, de ses besoins et du contexte de vie.",
+  "items": {
+    "partners": {
+      "title": "Les conjoint(e)s",
+      "description": "Accompagner son ou sa partenaire confronté(e) à une maladie, un handicap ou une perte d’autonomie, tout en préservant l’équilibre de la vie quotidienne."
+    },
+    "parents": {
+      "title": "Les parents",
+      "description": "Accompagner un enfant en situation de handicap ou atteint d’une maladie, en répondant à ses besoins spécifiques, parfois tout au long de sa vie."
+    },
+    "adultChildren": {
+      "title": "Les enfants adultes",
+      "description": "Soutenir un parent vieillissant ou en situation de perte d’autonomie, tout en conciliant vie familiale, personnelle et professionnelle."
+    },
+    "youngCaregivers": {
+      "title": "Les jeunes aidant(e)s",
+      "description": "Apporter une aide régulière à un proche dès l’enfance ou l’adolescence, tout en poursuivant sa scolarité, ses études ou sa vie sociale."
+    }
+  },
+  "demographics": {
+  "title": "L’aidance en France et en Espagne",
+  "description": "Des réalités démographiques qui témoignent de l’importance de l’aidance dans nos deux pays.",
+  "womenLabel": "Femmes",
+  "menLabel": "Hommes",
+  "countries": {
+    "france": {
+  "title": "France",
+  "totalLabel": "Proches aidant(e)s en France métropolitaine",
+  "genderTitle": "Répartition femmes-hommes",
+  "genderDescription": "Répartition au sein de la population des proches aidant(e)s.",
+  "ageLabel": "Jeunes aidant(e)s de 5 à 24 ans",
+  "sourceLabel": "DREES — Enquête Autonomie-Ménages 2022, publication de décembre 2025."
+},
+    "spain": {
+      "title": "Espagne",
+      "totalLabel": "Des personnes de 15 ans et plus apportent une aide non rémunérée au moins une fois par semaine.",
+      "genderTitle": "Taux d’aidance par sexe",
+      "genderDescription": "Pourcentage au sein de chaque sexe, à partir de 15 ans.",
+      "ageLabel": "Tranche d’âge la plus concernée",
+      "sourceLabel": "INE et Ministerio de Sanidad — ESdE 2023, publication 2025."
+    }
+  },
+  "methodologyNote": "Les périmètres et les méthodologies des enquêtes nationales diffèrent. Les indicateurs ne sont pas directement comparables."
+},
+  "note": "L’aidance ne se limite pas au cercle familial. Un ami, un voisin ou une autre personne de l’entourage peut également jouer un rôle d’aidant(e)."
+},
+"keyFigures": {
+  "title": "L’aidance en quelques chiffres",
+  "description": "En France comme en Espagne, des millions de personnes accompagnent régulièrement un proche en situation de fragilité, de handicap ou de perte d’autonomie.",
+  "countries": {
+    "france": {
+      "title": "France",
+      "value": 9348000,
+      "year": 2021,
+      "label": "de proches aidant(e)s",
+      "description": "Personnes âgées de 5 ans et plus apportant une aide régulière à un proche en situation de handicap ou de perte d’autonomie.",
+      "sourceName": "DREES — VQS 2021",
+      "sourceUrl": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255.pdf"
+    },
+    "spain": {
+      "title": "Espagne",
+      "value": 4404300,
+      "year": 2023,
+      "label": "d’aidant(e)s",
+      "description": "Personnes âgées de 15 ans et plus apportant au moins une fois par semaine une aide non professionnelle à des personnes âgées ou atteintes de maladies chroniques.",
+      "sourceName": "INE — ESdE 2023",
+      "sourceUrl": "https://www.msps.es/estadEstudios/estadisticas/encuestaSaludEspana/ESdE2023/ESdE2023_MOD3_ABS.pdf#page=1269"
+    }
+  },
+  "methodologyNote": "Les périmètres, les années de référence et les méthodologies des enquêtes nationales diffèrent. Ces chiffres ne sont pas directement comparables."
+},
+"challenges": {
+  "title": "Les défis du quotidien des aidant(e)s",
+  "description": "Accompagner un proche peut être une expérience enrichissante, mais aussi une responsabilité exigeante. Selon les situations, l’aidance peut avoir des conséquences sur la santé, la vie sociale, familiale et professionnelle.",
+  "items": {
+    "physicalFatigue": {
+      "title": "Fatigue physique",
+      "description": "Les efforts physiques, les déplacements fréquents, les interruptions du sommeil et le manque de repos peuvent progressivement fragiliser la santé des aidant(e)s."
+    },
+    "mentalLoad": {
+      "title": "Charge mentale et émotionnelle",
+      "description": "Anticiper les besoins du proche, organiser les rendez-vous, prendre des décisions et gérer les imprévus peut générer du stress, de l’anxiété et un sentiment d’épuisement."
+    },
+    "socialIsolation": {
+      "title": "Isolement social",
+      "description": "Le temps consacré à l’accompagnement peut réduire les occasions de voir ses proches, de pratiquer des loisirs ou de participer à des activités sociales."
+    },
+    "workLifeBalance": {
+      "title": "Conciliation des temps de vie",
+      "description": "Concilier l’accompagnement d’un proche avec son emploi, ses études, sa vie familiale et ses propres besoins peut devenir difficile."
+    },
+    "administrativeComplexity": {
+      "title": "Complexité administrative",
+      "description": "Identifier les interlocuteurs, comprendre ses droits, rechercher des informations fiables et effectuer les démarches nécessaires peut demander beaucoup de temps et d’énergie."
+    },
+    "lackOfSupport": {
+      "title": "Manque de relais",
+      "description": "L’absence de solutions d’accompagnement adaptées ou facilement accessibles peut rendre difficile le partage des responsabilités et la prise de temps pour soi."
+    }
+  },
+  "respite": {
+    "title": "Prendre du temps pour soi : l’importance du répit",
+    "description": "Pouvoir confier temporairement l’accompagnement de son proche à une personne de confiance ou à un service adapté permet de se reposer, de prendre soin de sa santé et de préserver ses activités personnelles. Le répit contribue à maintenir un équilibre durable entre l’aidance et les autres dimensions de la vie."
+  },
+  "note": "Les difficultés rencontrées ne sont pas identiques pour tous les aidant(e)s. Elles varient notamment selon les besoins de la personne accompagnée, la durée et l’intensité de l’aide, ainsi que les ressources et les soutiens disponibles."
+},
+"needs": {
+  "title": "De quels soutiens les aidant(e)s ont-ils besoin ?",
+  "description": "Accompagner un proche ne devrait pas signifier devoir faire face seul à toutes les responsabilités. L’accès à des ressources adaptées, à des connaissances et à des dispositifs de soutien peut faciliter le quotidien des aidant(e)s et contribuer à préserver leur qualité de vie.",
+  "items": {
+    "information": {
+      "title": "Accéder à une information fiable",
+      "description": "Trouver facilement des informations compréhensibles, actualisées et adaptées à sa situation, notamment sur les maladies, le handicap et les solutions d’accompagnement disponibles."
+    },
+    "rights": {
+      "title": "Connaître ses droits et les aides disponibles",
+      "description": "Identifier les dispositifs de soutien, les aides financières et sociales, les interlocuteurs compétents et les démarches à effectuer."
+    },
+    "emotionalSupport": {
+      "title": "Bénéficier d’un soutien psychologique et émotionnel",
+      "description": "Disposer d’espaces d’écoute, d’échange et de partage d’expériences pour exprimer ses préoccupations et rompre l’isolement."
+    },
+    "training": {
+      "title": "Se former et développer ses compétences",
+      "description": "Mieux comprendre les besoins de la personne accompagnée, acquérir des connaissances et apprendre les gestes utiles à son accompagnement quotidien."
+    },
+    "coordination": {
+      "title": "Faciliter la coordination de l’accompagnement",
+      "description": "Mieux organiser les rendez-vous, partager les responsabilités et faciliter les échanges entre les proches, les professionnels et les différents acteurs de l’accompagnement."
+    },
+    "respite": {
+      "title": "Accéder à des solutions de répit",
+      "description": "Identifier des solutions de relais adaptées à sa situation afin de préserver du temps pour sa santé, sa vie personnelle, familiale et professionnelle."
+    }
+  },
+  "projectApproach": {
+    "title": "Une approche centrée sur les aidant(e)s",
+    "description": "Ces besoins sont au cœur du projet T-IA-KI. En mobilisant les compétences de partenaires français et espagnols, le projet ambitionne de développer des ressources et des outils numériques adaptés aux réalités du quotidien des aidant(e)s."
+  }
+},
+"recognition": {
+  "title": "L’aidance : deux pays, des approches différentes",
+  "description": "En France comme en Espagne, le rôle des aidant(e)s fait l’objet d’une reconnaissance institutionnelle. Chaque pays dispose cependant de sa propre terminologie, de son cadre juridique et de ses modalités d’accompagnement.",
+  "countries": {
+    "france": {
+      "title": "France",
+      "terminology": {
+        "title": "Terminologie",
+        "terms": [
+          "Aidant(e)",
+          "Proche aidant",
+          "Aidant familial"
+        ]
+      },
+      "definition": {
+        "title": "Comment définit-on l’aidance ?",
+        "description": "La notion de proche aidant d’une personne âgée désigne une personne de la famille ou de l’entourage qui lui apporte régulièrement une aide non professionnelle dans les activités du quotidien. La notion d’aidant familial répond à une définition spécifique dans le cadre de la compensation du handicap."
+      },
+      "recognition": {
+        "title": "Reconnaissance institutionnelle",
+        "description": "Le cadre français distingue plusieurs situations d’aidance, notamment selon l’âge, le handicap et la perte d’autonomie de la personne accompagnée. Les droits et les dispositifs de soutien dépendent de la situation de l’aidant(e) et de la personne aidée."
+      },
+      "legalFramework": {
+        "title": "Cadre juridique",
+        "references": [
+          {
+            "title": "Code de l’action sociale et des familles — Article L. 113-1-3",
+            "description": "Définition du proche aidant d’une personne âgée.",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031716507"
+          },
+          {
+            "title": "Code de l’action sociale et des familles — Article R. 245-7",
+            "description": "Définition de l’aidant familial dans le cadre de la prestation de compensation du handicap.",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018782122"
+          }
+        ]
+      }
+    },
+    "spain": {
+      "title": "Espagne",
+      "terminology": {
+        "title": "Terminologie",
+        "terms": [
+          "Persona cuidadora",
+          "Cuidador/a no profesional",
+          "Cuidados en el entorno familiar",
+          "Persona cuidadora principal"
+        ]
+      },
+      "definition": {
+        "title": "Comment définit-on l’aidance ?",
+        "description": "Les soins non professionnels désignent l’accompagnement à domicile d’une personne en situation de dépendance par sa famille ou son entourage, en dehors d’un service professionnel de soins et d’accompagnement."
+      },
+      "recognition": {
+        "title": "Reconnaissance institutionnelle",
+        "description": "Le système espagnol pour l’autonomie et l’accompagnement de la dépendance (SAAD) encadre les services et les prestations liés à la dépendance. La réforme de 2026 renforce la reconnaissance des aidant(e)s non professionnel(le)s et des aidant(e)s principaux identifiés dans le programme individualisé d’accompagnement (PIA)."
+      },
+      "legalFramework": {
+        "title": "Cadre juridique",
+        "references": [
+          {
+            "title": "Ley 39/2006, de 14 de diciembre",
+            "description": "Loi relative à la promotion de l’autonomie personnelle et à l’accompagnement des personnes en situation de dépendance.",
+            "url": "https://www.boe.es/eli/es/l/2006/12/14/39/con"
+          },
+          {
+            "title": "Ley 4/2026, de 1 de octubre",
+            "description": "Réforme renforçant notamment la reconnaissance et les droits des aidant(e)s non professionnel(le)s.",
+            "url": "https://www.boe.es/eli/es/l/2026/10/01/4/con"
+          }
+        ]
+      }
+    }
+  },
+  "sourceLinkLabel": "Consulter le texte officiel",
+  "note": "Les notions et les dispositifs présentés ne sont pas juridiquement équivalents entre les deux pays. Les droits et les conditions d’accès aux aides dépendent de chaque situation et de la réglementation applicable."
+},
+"supportSchemes": {
+  "title": "Des dispositifs pour accompagner les aidant(e)s",
+  "description": "En France comme en Espagne, différents dispositifs permettent de soutenir les personnes accompagnées et leurs aidant(e)s. Les aides, les services et leurs conditions d’accès varient selon les territoires et les situations individuelles.",
+  "countryLabels": {
+    "france": "France",
+    "spain": "Espagne"
+  },
+  "categories": {
+    "financialSupport": {
+      "title": "Aides financières et prestations",
+      "france": [
+        {
+          "title": "Allocation personnalisée d’autonomie (APA)",
+          "description": "Une aide destinée aux personnes âgées en perte d’autonomie permettant notamment de financer des services d’accompagnement et, sous certaines conditions, une aide apportée par un proche."
+        },
+        {
+          "title": "Prestation de compensation du handicap (PCH)",
+          "description": "Une prestation destinée à compenser les conséquences du handicap, pouvant notamment financer une aide humaine ou le dédommagement d’un aidant familial."
+        },
+        {
+          "title": "Allocation journalière du proche aidant (AJPA)",
+          "description": "Une allocation permettant, sous certaines conditions, de compenser partiellement la perte de revenus liée à la réduction ou à l’interruption d’une activité professionnelle pour accompagner un proche."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Prestación económica para cuidados en el entorno familiar (PECEF)",
+          "description": "Une prestation économique destinée à la personne en situation de dépendance bénéficiant d’un accompagnement non professionnel dans son environnement familial."
+        },
+        {
+          "title": "Prestations économiques du SAAD",
+          "description": "Des prestations pouvant contribuer au financement de services d’accompagnement ou d’assistance personnelle, selon les besoins et les droits reconnus à la personne accompagnée."
+        }
+      ]
+    },
+    "workLifeBalance": {
+      "title": "Conciliation de la vie professionnelle et de l’aidance",
+      "france": [
+        {
+          "title": "Congé de proche aidant",
+          "description": "Un dispositif permettant de suspendre temporairement son activité professionnelle pour accompagner un proche en situation de handicap ou de perte d’autonomie, sous certaines conditions."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Permisos laborales",
+          "description": "Des congés prévus par la législation du travail permettant de faire face à certaines situations de maladie grave, d’hospitalisation ou de besoins familiaux urgents."
+        },
+        {
+          "title": "Adaptación y reducción de jornada",
+          "description": "Des possibilités d’aménagement ou de réduction du temps de travail pour faciliter la conciliation entre les responsabilités familiales et professionnelles."
+        }
+      ]
+    },
+    "respite": {
+      "title": "Solutions de répit",
+      "france": [
+        {
+          "title": "Plateformes d’accompagnement et de répit",
+          "description": "Des structures proposant notamment des solutions de relais, des conseils, des activités et un soutien aux aidant(e)s."
+        },
+        {
+          "title": "Accueil de jour et hébergement temporaire",
+          "description": "Des solutions permettant à la personne accompagnée de bénéficier temporairement d’un accueil adapté et à son aidant(e) de disposer de temps pour soi."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Centros de día",
+          "description": "Des structures d’accueil de jour proposant des activités et un accompagnement adapté aux personnes en situation de dépendance."
+        },
+        {
+          "title": "Servicios de respiro familiar",
+          "description": "Des solutions de relais permettant aux aidant(e)s de bénéficier de périodes de repos, selon les services disponibles sur leur territoire."
+        }
+      ]
+    },
+    "training": {
+      "title": "Formation et accompagnement",
+      "france": [
+        {
+          "title": "Formations pour les aidant(e)s",
+          "description": "Des ateliers et programmes permettant de mieux comprendre les maladies, le handicap et les gestes utiles à l’accompagnement quotidien."
+        },
+        {
+          "title": "Groupes de parole et soutien",
+          "description": "Des espaces d’écoute et de partage d’expériences proposés notamment par des associations et des structures d’accompagnement."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Formación de personas cuidadoras",
+          "description": "Des programmes visant à développer les connaissances et les compétences des aidant(e)s non professionnel(le)s, tout en préservant leur propre santé."
+        },
+        {
+          "title": "Programas de apoyo",
+          "description": "Des initiatives d’accompagnement, d’écoute et de soutien proposées par différents organismes publics et associatifs."
+        }
+      ]
+    },
+    "information": {
+      "title": "Information et orientation",
+      "france": [
+        {
+          "title": "Points d’information locaux et CLIC",
+          "description": "Des services de proximité permettant de s’informer sur les droits, les aides et les solutions d’accompagnement des personnes âgées."
+        },
+        {
+          "title": "MDPH et CCAS",
+          "description": "Des structures pouvant informer et orienter les personnes accompagnées et leurs aidant(e)s dans leurs démarches liées au handicap et à l’action sociale."
+        }
+      ],
+      "spain": [
+        {
+          "title": "Servicios sociales",
+          "description": "Des services sociaux de proximité assurant notamment des missions d’information, d’orientation et d’accompagnement."
+        },
+        {
+          "title": "Comunidades autónomas",
+          "description": "Les administrations régionales compétentes pour la reconnaissance de la dépendance et la mise en œuvre des services et prestations correspondants."
+        }
+      ]
+    }
+  },
+  "resources": {
+    "title": "Trouver des ressources adaptées à votre situation",
+    "description": "Découvrez les informations, les organismes et les ressources utiles pour mieux connaître les solutions d’accompagnement disponibles en France et en Espagne."
+  },
+  "resourcesLinkLabel": "Découvrir les ressources",
+  "note": "Cette présentation n’est pas exhaustive. Les conditions d’accès, les modalités de financement et la disponibilité des dispositifs varient selon les situations individuelles, les territoires et la réglementation applicable."
+}
+}

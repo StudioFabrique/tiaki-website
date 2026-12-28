@@ -1,9 +1,9 @@
 {
-  "hero": {
-    "title": "Recursos para personas cuidadoras",
-    "description": "Encuentra ayudas, trámites, organismos, asociaciones y guías útiles para acompañarte en el día a día.",
-    "searchPlaceholder": "Buscar una ayuda, un organismo, una guía..."
-  },
+"hero": {
+  "title": "Derechos y trámites",
+  "description": "Encuentra ayudas económicas, derechos, trámites administrativos y servicios de apoyo destinados a las personas cuidadoras y sus seres queridos en Francia y España.",
+  "searchPlaceholder": "Buscar una ayuda, un organismo, un trámite..."
+},
   "countrySelector": {
     "title": "Elige tu territorio",
     "description": "Las ayudas, los recursos y los organismos varían según el país.",
